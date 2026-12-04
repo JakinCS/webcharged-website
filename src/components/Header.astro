@@ -29,7 +29,7 @@ const {headerButtonLink = '/project-planning-call/'} = Astro.props;
           <MenuLink link="/about-us/" class="py-9" aria-current={pageUrl === "/about-us/" ? "page" : undefined}>About</MenuLink>
         </li>
       </ul>
-      <Button link={headerButtonLink} class="hidden md:inline-flex" data-umami-event="header-cta-btn">Book a call</Button>
+      <Button link={headerButtonLink} class="hidden md:inline-flex" data-umami-event="header-cta-btn">Get an estimate</Button>
       <button data-mobile-dropdown-trigger class="block lg:hidden cursor-pointer" aria-controls="mobile-dropdown-menu" aria-expanded="false">
         <img src="/icons/hamburger-electric.svg" alt="Menu icon" width="34" height="34">
       </button>
@@ -45,7 +45,7 @@ const {headerButtonLink = '/project-planning-call/'} = Astro.props;
           <img src="/images/webcharged-logo-black.svg" width="222" height="60" alt="Go to WebCharged Home" />
         </a>
         <div class="flex items-center gap-40">
-          <Button link={headerButtonLink} class="menu-book-button hidden md:block" data-umami-event="header-cta-btn">Book a call</Button>
+          <Button link={headerButtonLink} class="menu-book-button hidden md:block" data-umami-event="header-cta-btn">Get an estimate</Button>
           <button data-mobile-dropdown-close id="menu-close-button" class="cursor-pointer" aria-controls="mobile-dropdown-menu" aria-expanded="false">
             <img src="/icons/close-black.svg" alt="Close icon" width="34" height="34">
           </button>
@@ -58,10 +58,16 @@ const {headerButtonLink = '/project-planning-call/'} = Astro.props;
           <MobileMenuLink link="/recent-work/">Work</MobileMenuLink>
         </li>
         <li>
-          <MobileMenuLink link="/custom-website-design/">Website Design</MobileMenuLink>
+          <MobileMenuLink type="title">Services</MobileMenuLink>
         </li>
-        <li>
-          <MobileMenuLink link="/website-support-plans/">Website Support</MobileMenuLink>
+        <li class="ms-14">
+          <MobileMenuLink link="/custom-website-design/" type="subitem">Custom Website Design</MobileMenuLink>
+        </li>
+        <li class="ms-14">
+          <MobileMenuLink link="/starter-business-website-design/" type="subitem">Starter Website Design</MobileMenuLink>
+        </li>
+        <li class="mb-8 ms-14">
+          <MobileMenuLink link="/website-support-plans/" type="subitem">Website Support</MobileMenuLink>
         </li>
         <li>
           <MobileMenuLink link="/our-design-process/">Design Process</MobileMenuLink>
@@ -71,7 +77,7 @@ const {headerButtonLink = '/project-planning-call/'} = Astro.props;
         </li>
       </ul>
       <div class="w-[fit-content] pt-32">
-        <Button link={headerButtonLink} class="menu-book-button inline-flex md:hidden" data-umami-event="header-cta-btn">Book a call</Button>
+        <Button link={headerButtonLink} class="menu-book-button inline-flex md:hidden" data-umami-event="header-cta-btn">Get an estimate</Button>
       </div>
     </nav>
 
