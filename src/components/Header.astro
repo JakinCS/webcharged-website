@@ -23,10 +23,10 @@ const {headerButtonLink = '/project-planning-call/'} = Astro.props;
         </li> 
         <DropdownItem />
         <li>
-          <MenuLink link="/our-design-process/" class="py-9" aria-current={pageUrl === "/our-design-process/" ? "page" : undefined}>Design Process</MenuLink>
+          <MenuLink link="/my-design-process/" class="py-9" aria-current={pageUrl === "/my-design-process/" ? "page" : undefined}>Design Process</MenuLink>
         </li>
         <li>
-          <MenuLink link="/about-us/" class="py-9" aria-current={pageUrl === "/about-us/" ? "page" : undefined}>About</MenuLink>
+          <MenuLink link="/about-webcharged/" class="py-9" aria-current={pageUrl === "/about-webcharged/" ? "page" : undefined}>About</MenuLink>
         </li>
       </ul>
       <Button link={headerButtonLink} class="hidden md:inline-flex" data-umami-event="header-cta-btn">Get an estimate</Button>
@@ -70,10 +70,10 @@ const {headerButtonLink = '/project-planning-call/'} = Astro.props;
           <MobileMenuLink link="/website-support-plans/" type="subitem">Website Support</MobileMenuLink>
         </li>
         <li>
-          <MobileMenuLink link="/our-design-process/">Design Process</MobileMenuLink>
+          <MobileMenuLink link="/my-design-process/">Design Process</MobileMenuLink>
         </li>
         <li>
-          <MobileMenuLink link="/about-us/">About</MobileMenuLink>
+          <MobileMenuLink link="/about-webcharged/">About</MobileMenuLink>
         </li>
       </ul>
       <div class="w-[fit-content] pt-32">
