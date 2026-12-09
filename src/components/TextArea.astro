@@ -21,11 +21,11 @@ const inputStyles = regularStyles + ' ' + interactiveStyles + ' ' + (className ?
 <div class="flex flex-col gap-12">
   <label for={name} class={labelStyles}>{label}<span class={!isRequired && 'hidden'}> *</span></label>
   <textarea name={name} id={name} rows="4" placeholder={placeholder} class={inputStyles} required={isRequired ? "required" : undefined} {...rest}></textarea>
-  <p class="hidden peer-user-invalid:block text-error font-semibold text-16">This field is required.</p>
+  <p class="hidden peer-user-invalid:block [.show-errors_&]:peer-invalid:block text-error font-semibold text-16">This field is required.</p>
 </div>
 
 <style>
-  textarea:user-invalid {
+  textarea:user-invalid, :global(.show-errors) textarea:invalid {
     outline-color: var(--color-error);
     outline-width: 0.125rem;
     border-color: var(--color-error);

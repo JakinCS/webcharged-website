@@ -52,10 +52,10 @@ The website is built to be fast. And since it is a static website, it produces e
 | **Framework** | [Astro](https://astro.build) |
 | **Styling** | [Tailwind CSS](https://tailwindcss.com) |
 | **Scripting** | Vanilla JavaScript (no frontend framework) |
-| **Form Handling** | Custom-built forms → [Cloudflare Worker](https://workers.cloudflare.com) (separate repo) |
+| **Form Handling** | Astro Actions through [Cloudflare Workers](https://workers.cloudflare.com) |
 | **Call Booking** | [Cal.com](https://cal.com) embed |
 | **Analytics** | [Umami](https://umami.is/) |
-| **Hosting** | [Cloudflare Pages](https://pages.cloudflare.com) |
+| **Hosting** | [Cloudflare](https://workers.cloudflare.com) |
 
 ***
 
@@ -68,6 +68,7 @@ webcharged-website/
 ├── public/             # Static assets (images, fonts, favicons)
 ├── src/
 │   ├── components/     # Reusable UI components
+│   ├── actions/        # Server-side Astro Actions
 │   ├── layouts/        # Page layout templates
 │   ├── pages/          # One file per route
 │   ├── scripts/        # Vanilla JS for interactivity and form handling
@@ -111,9 +112,9 @@ Output is generated in the `dist/` folder.
 
 ## Deployment
 
-Hosted on **Cloudflare Pages**. Production deployments trigger automatically on push to the main branch via the Cloudflare Pages Git integration.
+Hosted on **Cloudflare Workers** using the Astro Cloudflare adapter. Static pages are prerendered at build time; Astro Actions run on the Worker. Build with `npm run build` and deploy with `npx wrangler deploy`.
 
-The contact form submits to a **Cloudflare Worker** (maintained in a separate private repository) which handles email delivery via a third-party email service.
+The estimate form sends email through Brevo from an Astro Action. Configure `BREVO_API_KEY` and `TO_EMAIL` as Worker secrets/environment variables in Cloudflare. For local development, put these values in `.dev.vars` at the project root.
 
 ***
 

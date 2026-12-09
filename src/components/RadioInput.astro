@@ -34,14 +34,13 @@ const radioLabelStyles = "radio-label text-parchment text-16 grow-1"
     }
   </div>
 
-  <p class="hidden group-has-[input:user-invalid]:block text-error font-semibold text-16">This field is required.</p>
+  <p class="hidden [.show-errors_&]:group-has-[input:invalid]:block :group-has-[input:user-invalid]:block text-error font-semibold text-16">This field is required.</p>
 
 </div>
 
 <style>
-  .input-container:has(input:user-invalid) {
+  .input-container:has(input:user-invalid), :global(.show-errors) .input-container:has(input:invalid) {
     border-color: var(--color-error);
-    /* transform: rotateZ(12deg); */
   }
   .radio-label {
     position: relative;
