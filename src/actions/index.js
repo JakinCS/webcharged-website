@@ -2,21 +2,21 @@ import { ActionError, defineAction } from "astro:actions";
 import { z } from "astro/zod";
 import { env } from "cloudflare:workers";
 
-const honeypotSchema = z.object({ nickname: z.string().optional() }).passthrough();
+const honeypotSchema = z.looseObject({ nickname: z.string().optional() });
 
 const estimateSchema = z.object({
   website_type: z.string().trim().min(1, "Website type is required."),
   number_of_pages: z.string().trim().min(1, "Number of pages is required."),
   features: z.array(z.string()).default([]),
   name: z.string().trim().min(1, "Name is required."),
-  email: z.string().trim().email("Invalid email address."),
+  email: z.email({ error: "Invalid email address." }),
   business_name: z.string().trim().min(1, "Business name is required."),
   current_website: z.string().optional().default(""),
   message: z.string().optional().default(""),
   nickname: z.string().optional().default(""),
 });
 
-function escapeHtml(value: string) {
+function escapeHtml(value) {
   return value
     .replace(/&/g, "&amp;")
     .replace(/</g, "&lt;")
@@ -65,7 +65,7 @@ export const server = {
         <p>${escapeHtml(message).replace(/\r?\n/g, "<br>")}</p>
       `;
 
-      let response: Response;
+      let response;
       try {
         response = await fetch("https://api.brevo.com/v3/smtp/email", {
           method: "POST",
