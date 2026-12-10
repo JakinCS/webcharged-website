@@ -9,50 +9,55 @@ function loadCalEmbed() {
   calLoaded = true;
 
   document.getElementById('cal-facade')?.remove();
-  document.getElementById('my-cal-inline-project-planning-call').style.display = 'block';
+  document.getElementById('my-cal-inline-project-discussion-call').style.display = 'block';
 
   // Dynamically inject the Cal.com script
-  (function (C, A, L) {
-    let p = function (a, ar) { a.q.push(ar); };
-    let d = C.document;
-    C.Cal = C.Cal || function () {
-      let cal = C.Cal; let ar = arguments;
-      if (!cal.loaded) {
-        cal.ns = {}; cal.q = cal.q || [];
-        d.head.appendChild(d.createElement("script")).src = A;
-        cal.loaded = true;
-      }
-      if (ar[0] === L) {
-        const api = function () { p(api, arguments); };
-        const namespace = ar[1]; api.q = api.q || [];
-        if (typeof namespace === "string") {
+
+  (function (C, A, L) { 
+    let p = function (a, ar) { a.q.push(ar); }; 
+    let d = C.document; 
+    C.Cal = C.Cal || function () { 
+      let cal = C.Cal; let ar = arguments; 
+      if (!cal.loaded) { 
+        cal.ns = {}; cal.q = cal.q || []; 
+        d.head.appendChild(d.createElement("script")).src = A; 
+        cal.loaded = true; 
+      } 
+      if (ar[0] === L) { 
+        const api = function () { p(api, arguments); }; 
+        const namespace = ar[1]; api.q = api.q || []; 
+        if(typeof namespace === "string"){
           cal.ns[namespace] = cal.ns[namespace] || api;
           p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]);
         } else p(cal, ar); return;
-      } p(cal, ar);
-    };
+      } p(cal, ar); 
+    }; 
   })(window, "https://app.cal.com/embed/embed.js", "init");
 
-  Cal("init", "project-planning-call", { origin: "https://app.cal.com" });
+  Cal("init", "project-discussion-call", {origin:"https://app.cal.com"});
 
-  Cal.ns["project-planning-call"]("inline", {
-    elementOrSelector: "#my-cal-inline-project-planning-call",
-    config: { 
-      layout: "month_view", 
-      useSlotsViewOnSmallScreen: "true",
-      marketingconsent: String(zaraz?.consent?.get("NtIl") ?? false)
+  Cal.config = Cal.config || {};
+  Cal.config.forwardQueryParams = true;
+
+  Cal.ns["project-discussion-call"]("inline", {
+    elementOrSelector:"#my-cal-inline-project-discussion-call",
+    config: {
+      "layout":"month_view",
+      "useSlotsViewOnSmallScreen":"true",
+      "marketingconsent": String(zaraz?.consent?.get("NtIl") ?? false)
     },
-    calLink: "jakinstahl/project-planning-call",
+    calLink: "jakinstahl/project-discussion-call",
   });
 
-  Cal.ns["project-planning-call"]("ui", {
-    cssVarsPerTheme: {
-      light: { "cal-brand": "#222F2F" },
-      dark: { "cal-brand": "#FFF7EB" }
+  Cal.ns["project-discussion-call"]("ui", {
+    "cssVarsPerTheme":{
+      "light":{"cal-brand":"#222F2F"},
+      "dark":{"cal-brand":"#FFF7EB"}
     },
-    hideEventTypeDetails: true,
-    layout: "month_view"
+    "hideEventTypeDetails":false,
+    "layout":"month_view"
   });
+
 
   // Listen for successful booking and fire Zaraz tracking
   // This is originally implemented and used for the Google Ads integration

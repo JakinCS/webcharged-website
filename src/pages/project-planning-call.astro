@@ -72,19 +72,19 @@ const headContent = {
   metaTitle: "Want to Discuss Your Project? - Schedule a Call with Me",
   metaDescription: "Schedule a 30 minute call with me to discuss your project. I want to understand your goals. No obligation to work with me.",
   schemaMarkup,
-  socialMediaImagePath: '/images/social/Project-Planning-Call-Facebook.jpg',
+  socialMediaImagePath: '/images/social/Project-Discussion-Call-Facebook.jpg',
   socialMediaImageDesc: 'WebCharged. Book a 30 minute call with me to discuss your project',
-  twitterImagePath: '/images/social/Project-Planning-Call-Twitter.jpg',
+  twitterImagePath: '/images/social/Project-Discussion-Call-Twitter.jpg',
 }
 ---
 
 <MainLayout headContent={headContent}>
-  <section class="flex justify-center bg-blue-gradient px-32 md:px-53 lg:px-59 py-85 md:py-223 lg:py-249">
+  <section class="flex justify-center bg-blue-gradient px-32 md:px-53 lg:px-59 py-85 md:py-138 lg:py-154">
     <div class="grow-1 flex flex-col gap-20 md:gap-22 lg:gap-36 max-w-1281">
-      <H1>Book your project planning call!</H1>
+      <H1>Discuss your website design project</H1>
       <div class="flex flex-col gap-9">
-        <Text class="text-parchment max-w-300 md:max-w-350 lg:max-w-400">
-          Ready to get a professional website and start increasing your profits?
+        <Text class="text-parchment max-w-300 md:max-w-350 lg:max-w-640">
+          Book a time with me to discuss your project. I want to understand your goals and answer any questions you may have.
         </Text>
         <Text class="text-parchment font-semibold">
           Let’s talk.
@@ -93,21 +93,17 @@ const headContent = {
     </div>
   </section>
   <section class="flex justify-center px-32 md:px-53 lg:px-59 py-53 md:py-95">
-    <div class="grow-1 flex flex-col gap-20 md:gap-36 max-w-1281">
-      <H2 class="md:text-center">What's a project planning call?</H2>
+    <div class="grow-1 flex flex-col gap-36 md:gap-59 max-w-1281">
+      <H2 class="md:text-center">Book a call using the calendar</H2>
       <div class="flex flex-col gap-20">
+        <H3>What's the call about?</H3>
         <Text>
-          <span class="font-semibold">It’s a quick 30 min call.</span> I’ll discuss your project and understand your goals. It’s a opportunity to answer any questions you may have.
+          <span class="font-semibold">It’s a quick 15 min call.</span> We’ll discuss your project so I can understand what you are looking for. I should get everything I need to give you a close estimate of the cost of the project.
         </Text>
         <Text>
-          <span class="font-semibold">There’s no pressure or obligation.</span> It’s simply a conversation to figure out if we’d make a good team.
+          <span class="font-semibold">It’s simply a conversation.</span> It's a great opportunity for you to ask any questions you may have. Regardless of whether you chose to work with me or not, you should come away with a clearer idea of your needs.
         </Text>
       </div>
-    </div>
-  </section>
-  <section class="flex justify-center px-32 md:px-53 lg:px-59 pb-53 md:pb-95 pt-12 md:pt-14">
-    <div class="grow-1 flex flex-col gap-20 md:gap-36 max-w-1281">
-      <H2 class="md:text-center">Book a call using the calendar</H2>
       <Text>
         Choose a day and a time that works best for you on the booking calendar below. After you book a call, you’ll receive an email with details confirming the call.
       </Text>
@@ -140,16 +136,21 @@ const headContent = {
           </div>
 
           <!-- The actual cal.com container (hidden initially) -->
-          <div 
+          <!-- <div 
             id="my-cal-inline-project-planning-call" 
             style="width:100%; overflow:scroll; display:none;"
           >
+          </div> -->
+          <div 
+            id="my-cal-inline-project-discussion-call" 
+            style="width:100%; overflow:scroll; display:none;"
+          >  
           </div>
         </div>
       </div>
     </div>
   </section>
-  <section class="flex flex-col items-center px-32 md:px-53 lg:px-59 py-85 md:py-138 lg:py-154 bg-blue gap-32 md:gap-36">
+  <section class="flex flex-col items-center px-32 md:px-53 lg:px-59 py-85 md:py-95 bg-blue gap-32 md:gap-36">
     <div class="flex flex-col items-center gap-12 md:gap-14">
       <H2 color="parchment">Call or text me to book</H2>
       <Text class="text-parchment max-w-450 md:max-w-535 lg:max-w-600">
