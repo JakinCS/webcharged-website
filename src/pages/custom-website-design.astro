@@ -188,7 +188,7 @@ const FAQs = [
 
 ---
 
-<MainLayout headContent={headContent} headerButtonLink='#schedule-call-section'>
+<MainLayout headContent={headContent}>
   <section class="flex justify-center bg-blue-gradient px-32 md:px-53 lg:px-59 py-85 md:py-154">
     <div class="grow-1 flex flex-col gap-32 md:gap-36 max-w-1281">
       <div class="flex flex-col gap-20 md:gap-36">
@@ -206,7 +206,7 @@ const FAQs = [
           </Text>
         </div>
       </div>
-      <Button link="#schedule-call-section" class='self-start' data-umami-event="hero-cta-btn">Get a free estimate</Button>
+      <Button link="/get-estimate/" class='self-start' data-umami-event="hero-cta-btn">Get a free estimate</Button>
     </div>
   </section>
   <section class="flex justify-center lg:px-95 overflow-hidden">
@@ -344,7 +344,7 @@ const FAQs = [
           </div>
 
         </div>
-        <Button class="self-center lg:self-start" link="#schedule-call-section" data-umami-event="middle-section-btn-1">Get your free estimate</Button>
+        <Button class="self-center lg:self-start" link="/get-estimate/" data-umami-event="middle-section-btn-1">Get your free estimate</Button>
       </div>
     </div>
   </section>
@@ -530,7 +530,7 @@ const FAQs = [
             </div>
           </div>
         </div>
-        <Button fixedWidth={{ isFixed: true, maxWidthClass: 'max-w-259' }} link="#schedule-call-section" data-umami-event="middle-section-btn-3">Get a free estimate</Button>
+        <Button fixedWidth={{ isFixed: true, maxWidthClass: 'max-w-259' }} link="/get-estimate/" data-umami-event="middle-section-btn-3">Get a free estimate</Button>
       </div>
       <div class="self-stretch toggle-group flex flex-col gap-20 md:gap-36">
         <ServiceDetailsToggle title="Pricing details">
@@ -595,7 +595,7 @@ const FAQs = [
             you can cancel the project before the development begins and get your money back.
           </Text>
         </div>
-        <Button fixedWidth={{ isFixed: true, maxWidthClass: 'max-w-320', breakpoint: 'md' }} link="#schedule-call-section" data-umami-event="middle-section-btn-4">Get a free estimate</Button>
+        <Button fixedWidth={{ isFixed: true, maxWidthClass: 'max-w-320', breakpoint: 'md' }} link="/get-estimate/" data-umami-event="middle-section-btn-4">Get a free estimate</Button>
       </div>
     </div>
   </section>
@@ -655,75 +655,32 @@ const FAQs = [
       </div>
     </div>
   </section>
-  <section id='schedule-call-section' class="flex flex-col items-center px-32 md:px-53 lg:px-95 py-59">
+  <section class="flex flex-col items-center px-32 md:px-53 lg:px-95 py-59">
     <div class="grow-1 flex flex-col gap-36 max-w-559 md:max-w-1210">
       <div class="flex flex-col md:flex-row-reverse items-center md:items-start gap-36">
         <img class="rounded-md headshot-2-owner" src="/images/headshot-2-owner-jakin-stahl.webp" alt="Headshot of the owner Jakin Stahl" width="160" height="200" loading="lazy">
         <div class="flex flex-col gap-22 md:gap-36">
-          <H2>Schedule a call</H2>
+          <H2>Request your free estimate</H2>
           <div class="flex flex-col gap-14">
             <Text>
-              Ready to start your project? 
-              Begin by having a 30-minute call with me (Jakin). 
-              I want to understand your needs and figure out if it makes sense to work together.
-            </Text>
-            <Text>
-              No pressure. Zero commitment. Just a conversation.
+              I am happy to provide you with a free estimate for your website project. 
+              After I review your project needs, I will send over a rough estimate. 
+              Then you can decide if you want to move forward with the project.
             </Text>
           </div>
-        </div>
-      </div>
-      <div>
-        <div class="cal-facade-wrapper">
-          <!-- Placeholder shown before the embed loads -->
-          <div id="cal-facade" aria-label="Booking calendar loading area">
-            <div class="cal-placeholder">
-              <Text class="font-semibold text-center">Loading booking calendar…</Text>
-            </div>
-          </div>
-
-          <!-- For when the calendar can't be loaded (cookie reasons) -->
-          <div id="cal-load-error" class="hidden flex flex-col gap-32 md:gap-36 items-center px-12 md:px-22 py-20 md:py-36 border-[1.5px] border-charcoal rounded-md">
-            <H3>⚠️ The booking calendar failed to load.</H3>
-            <p>Your cookie settings do not allow us to display the booking calendar.</p>
-            <div class="flex flex-col items-center gap-12 md:gap-14">
-              <Text>
-                <a href="#" onclick="if(typeof zaraz !== 'undefined'){zaraz?.showConsentModal();} return false" class="underline hover:text-spark active:text-spark focus:text-spark focus-visible:text-spark">Adjust your cookie settings</a> and <a href="" class="underline hover:text-spark active:text-spark focus:text-spark focus-visible:text-spark">refresh the page</a>.
-              </Text>
-              <Text>OR</Text>
-              <Button link="https://cal.com/jakinstahl/project-planning-call/" target='_blank' class="self-center" data-umami-event="external-booking-btn">Open booking page</Button>
-            </div>
-          </div>
-          <!-- For when the calendar can't be loaded (browser or blocker reasons) -->
-          <div id="cal-load-error-2" class="hidden flex flex-col gap-19 md:gap-21 items-center px-12 md:px-22 py-20 md:py-36 border-[1.5px] border-charcoal rounded-md">
-            <H3>⚠️ The booking calendar failed to load.</H3>
-            <p class="mb-15">This could be because of your browser settings or a browser extension (like an ad blocker).</p>
-            <Button link="https://cal.com/jakinstahl/project-planning-call/" target='_blank' class="self-center" data-umami-event="external-booking-btn">Open booking page</Button>
-          </div>
-
-          <!-- The actual cal.com container (hidden initially) -->
-          <div 
-            id="my-cal-inline-project-planning-call" 
-            style="width:100%; overflow:scroll; display:none;"
-          >
-          </div>
+          <Button class="self-start" link="/get-estimate/" data-umami-event="page-bottom-cta-btn">Get an estimate today</Button>
         </div>
       </div>
     </div>
   </section>
   <script>
     import '../scripts/toggle-script.js';
-    import '../scripts/load-cal.js';
-    import '../scripts/close-menu.js';
     import '../scripts/toggle-webdesign-price.js';
   </script>
 </MainLayout>
 
 <style>
   @media screen and (width < 46.875rem) {
-    .game-plan-line {
-      height: 90%;
-    }
     .lightning-graphic {
       bottom: calc((42.125rem - 100%) / -2);
       right: calc(-1 * (188px + (55.512px - 15.42vw)));
@@ -731,12 +688,6 @@ const FAQs = [
     .gray-lightning {
       top: calc((31.625rem - 100%) / -2);
     }
-  }
-  @media screen and (min-width: 46.875rem) {
-    .game-plan-line {
-      height: calc(90% - 4.5rem);
-    }
-    
   }
   @media screen and (min-width: 46.875rem) and (width < 71.875rem) {
     .lightning-graphic {
