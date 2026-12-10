@@ -27,7 +27,7 @@ form.addEventListener('submit', async (e) => {
     const { data: result, error } = await actions.submitEstimate(data);
 
     if (!error && result?.success) {
-      status.textContent = '✓ Message sent! We\'ll get back to you soon.';
+      status.textContent = '✓ Message sent! I\'ll get back to you soon.';
       form.reset();
       hidePhoneField();
       umami.track('estimate-form-submitted');

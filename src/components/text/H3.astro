@@ -1,8 +1,17 @@
 ---
+//@ts-nocheck
 
 const { color, class: className, ...rest } = Astro.props;
 
-let colorStyle = color ? `text-${color} ` : "text-blue ";
+const colorMap = {
+  electric: 'text-electric',
+  spark: 'text-spark',
+  cable_shade_2: 'text-cable-shade-2',
+  blue: 'text-blue',
+  parchment: 'text-parchment',
+};
+
+let colorStyle = color ? colorMap[color] + ' ' : "text-blue ";
 let styles = colorStyle + 'text-19/[120%] md:text-23 lg:text-27 font-semibold' + (className ? " " + className : "");
 
 ---

@@ -5,9 +5,8 @@ import H2 from "../components/text/H2.astro";
 import H3 from "../components/text/H3.astro";
 import Text from "../components/text/Text.astro";
 import Button from "../components/Button.astro";
-import PricingCardItem from "../components/PricingCardItem.astro";
+import ServiceDetailsToggle from "../components/ServiceDetailsToggle.astro";
 import CTASection from "../components/CTASection.astro";
-import FAQ from "../components/FAQ.astro";
 
 
 const schemaMarkup = {
@@ -15,16 +14,16 @@ const schemaMarkup = {
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://webchargedsolutions.com/website-support-plans/#webpage",
-      "url": "https://webchargedsolutions.com/website-support-plans",
-      "name": "Website Support Plans in Yuma - Achieve Peace of Mind",
+      "@id": "https://webchargedsolutions.com/starter-business-website-design/#webpage",
+      "url": "https://webchargedsolutions.com/starter-business-website-design",
+      "name": "WebCharged | Starter Website Design for Small Businesses",
       "isPartOf": { "@id": "https://webchargedsolutions.com/#organization" },
-      "description": "I provide website support and maintenance plans for Yuma, Arizona. Includes free hosting and privacy law protection.",
-      "breadcrumb": { "@id": "https://webchargedsolutions.com/website-support-plans/#breadcrumb" }
+      "description": "Affordable starter website design for small businesses. Get a professional-looking website that loads fast, is mobile-friendly, and includes analytics setup.",
+      "breadcrumb": { "@id": "https://webchargedsolutions.com/starter-business-website-design/#breadcrumb" }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://webchargedsolutions.com/website-support-plans/#breadcrumb",
+      "@id": "https://webchargedsolutions.com/starter-business-website-design/#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -35,359 +34,286 @@ const schemaMarkup = {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Website Support Plans"
+          "name": "Starter Website Design"
         }
       ]
     },
     {
       "@type": "Service",
-      "@id": "https://webchargedsolutions.com/website-support-plans/#service",
-      "name": "Website Support and Maintenance",
-      "serviceType": "Managed Website Support and Maintenance",
+      "@id": "https://webchargedsolutions.com/starter-business-website-design/#service",
+      "name": "Starter Website Design",
+      "serviceType": "Web Design and Development",
       "provider": { "@id": "https://webchargedsolutions.com/#organization" },
       "areaServed": { "@type": "Place", "name": "Worldwide" },
-      "description": "Professional website support plans including hosting, analytics software, unlimited content updates, software updates, daily backups, auto-updating privacy policies, and monthly website reports. Available for custom-built and WordPress/platform-based websites.",
+      "description": "An affordable, clean, and fast-loading template-based website for small businesses, customized with your logo, colors, and business info. Launched in 2-3 weeks.",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Monthly Payment Plan",
+          "price": "99.00",
+          "priceCurrency": "USD",
+          "url": "https://webchargedsolutions.com/starter-business-website-design",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "unitCode": "MON",
+            "price": "99.00",
+            "priceCurrency": "USD",
+            "billingDuration": 6,
+            "billingIncrement": 1
+          },
+          "description": "Starter website design package paid at $99/month for 6 months. Includes website hosting during the 6-month plan, analytics setup, and 1 month of free post-launch support.",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "One-Time Payment",
+          "price": "500.00",
+          "priceCurrency": "USD",
+          "url": "https://webchargedsolutions.com/starter-business-website-design",
+          "description": "Starter website design package as a single flat-fee payment of $500. Includes 1 month of website hosting, analytics setup, and 1 month of free post-launch support.",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
-        "name": "Website Support Plans",
+        "name": "Starter Website Features",
         "itemListElement": [
-          {
-            "@type": "Offer",
-            "name": "Custom-Built Website Support Plan",
-            "price": "80.00",
-            "priceCurrency": "USD",
-            "priceSpecification": {
-              "@type": "UnitPriceSpecification",
-              "unitCode": "MON",
-              "price": "80.00",
-              "priceCurrency": "USD"
-            },
-            "description": "Website support plan for custom-built (hand-coded) websites. Includes high-performance hosting, analytics software, unlimited content updates, software updates, website backups, auto-updating privacy policies, and a monthly website report."
-          },
-          {
-            "@type": "Offer",
-            "name": "WordPress & Platform Website Support Plan",
-            "price": "125.00",
-            "priceCurrency": "USD",
-            "priceSpecification": {
-              "@type": "UnitPriceSpecification",
-              "unitCode": "MON",
-              "price": "125.00",
-              "priceCurrency": "USD"
-            },
-            "description": "Website support plan for WordPress and other platform-based websites. Includes all standard support features plus more frequent software updates, reliable high-performance hosting for dynamic platforms, and security and performance monitoring. Custom quotes available for especially large or complex sites."
-          }
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Clean Template Design" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mobile-Friendly Development" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fast-Loading Lightweight Code" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Quick 2-3 Week Turnaround" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Analytics Setup" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "1 Month Post-Launch Support" } }
         ]
       }
     },
     {
-      "@type": "FAQPage",
-      "@id": "https://webchargedsolutions.com/website-support-plans/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How fast is your response time to website support requests?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "For regular content updates, I make the changes within 1-2 business days, though it frequently only takes 24 hours. More extensive website updates may take longer depending on the size of the request."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What happens if I need a major update to my website?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Extensive updates beyond regular content changes are handled at $50/hour. This includes rewriting a full page, adding a new section, or setting up a new integration. For especially large projects, a custom quote is provided upfront."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Will you support a website that you didn't originally build?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, I support any website even if I didn't build it. A one-time $200 startup fee applies for websites I didn't create, covering the extra time needed to familiarize myself with the website and perform required setup."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are there any long-term contracts required?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No long-term contracts are required for my website support plans. You can cancel your plan at any time, allowing your business to stay flexible as your needs change."
-          }
-        }
-      ]
+      "@type": "Person",
+      "@id": "https://webchargedsolutions.com/#jakinstahl",
+      "name": "Jakin Stahl",
+      "jobTitle": "Owner, Designer, and Developer",
+      "worksFor": { "@id": "https://webchargedsolutions.com/#organization" },
+      "image": "https://webchargedsolutions.com/images/headshot-2-owner-jakin-stahl.webp"
     }
   ]
 }
 
 const headContent = {
-  metaTitle: "Starter Website",
-  metaDescription: "I provide website support and maintenance plans for Yuma, Arizona. Includes free hosting and privacy law protection.",
+  metaTitle: "WebCharged | Starter Website Design for Small Businesses",
+  metaDescription: "Affordable starter website design for small businesses. Get a professional-looking website that loads fast, is mobile-friendly, and includes analytics setup.",
   schemaMarkup,
-  socialMediaImagePath: '/images/social/Support-Plans-Facebook.jpg',
-  socialMediaImageDesc: 'WebCharged. Offering website support that keeps your website running smoothly and gives you peace of mind.',
-  twitterImagePath: '/images/social/Support-Plans-Twitter.jpg',
 }
-
-const FAQQuestions = [
-  {
-    title: "How fast is your response time to content change requests?",
-    content: [
-      "For regular content updates, I make the changes you want within 1-2 business (although it frequently only takes 24 hours). \
-      If you want a more extensive website update, it can take longer depending on the size of the update request."       
-    ]
-  },
-  {
-    title: "What happens if I need a major update to my website?",
-    content: [
-      "If you need something more extensive than a regular content update, I handle those at $50/hour. \
-      Examples of more extensive updates include rewriting a full page, adding a new section, or setting up a new integration. \
-      For especially large projects or updates, I'll put together a custom quote so you know exactly what to expect upfront."       
-    ]
-  },
-  {
-    title: "Will you support a website that you didn't originally build?",
-    content: [
-      "Yes, I will support any website even if I didn’t build it. \
-      But I do require a $200 startup fee for websites that I didn’t create. \
-      This is because it takes some extra time for me to familiarize myself \
-      with your website and business and perform the required setup."       
-    ]
-  },
-  {
-    title: "Are there any long-term contracts required?",
-    content: [
-      "I don’t require any long-term contracts for my website support plans. \
-      You can cancel your plan anytime. This allows your business to be flexible as your needs change."       
-    ]
-  },
-]
 
 ---
 
 <MainLayout headContent={headContent}>
   <section class="flex justify-center bg-blue-gradient px-32 md:px-53 lg:px-59 py-85 md:py-154">
-    <div class="grow-1 flex flex-col gap-53 md:gap-36 max-w-1281">
-      <div class="flex flex-col gap-20 md:gap-36">
-        <H1 class="max-w-500 md:max-w-600 lg:max-w-800">Get going with a starter website</H1>
+    <div class="grow-1 flex flex-col gap-36 max-w-1281">
+      <div class="flex flex-col gap-20 md:gap-20">
+        <H1 class="flex flex-col gap-12 max-w-400 md:max-w-480 lg:max-w-720">
+          <span class="text-parchment text-16 md:text-19">Starter website design</span>
+          <span>A professional website without the cost of a custom design</span>
+        </H1>
         <Text class="text-parchment max-w-475 md:max-w-575 lg:max-w-650">
-          My maintenance services prevent broken features, security issues, 
-          and slow loading times from damaging your reputation.
+          A clean, fast website for small businesses that want to look credible and start getting calls. Launched in 2-3 weeks.
         </Text>
       </div>
-      <Button link="/get-website-support/" class='self-start' data-umami-event="hero-cta-btn">Protect your website</Button>
+      <Button link="/get-estimate/" class='self-start' data-umami-event="hero-cta-btn">Get a free estimate</Button>
     </div>
   </section>
   <section class="flex justify-center px-32 md:px-53 lg:px-59 py-53 md:py-95">
     <div class="grow-1 flex flex-col md:items-center gap-32 md:gap-36 max-w-1032">
-      <H2>The cost of ignoring website maintenance</H2>
-      <div class="flex flex-col gap-20 md:gap-22">
+      <H2>The cost of having no website</H2>
+      <div class="flex flex-col gap-20 md:gap-36">
         <Text>
-          By ignoring website maintenance, you are susceptible to these risks:
+          If you are a new business or simply want to keep costs low, you may be tempted to go without a website, but there are costs to your business if you choose this.
         </Text>
         <div class="flex flex-col gap-8">
-          <H3 color="spark">Security</H3>
+          <H3 color="cable_shade_2">Answering the same basic questions over and over</H3>
           <Text>
-            If your software is outdated, hackers can take advantage of this. 
-            They can steal sensitive data or temporarily shut down your website, disrupting your business.
+            Without a website listing your services, service area, 
+            and how to get a quote, every potential client has to call or message you 
+            just to figure out if you're what they're looking for.
           </Text>
         </div>
         <div class="flex flex-col gap-8">
-          <H3 color="spark">Customer Trust</H3>
+          <H3 color="cable_shade_2">Lower confidence in your business</H3>
           <Text>
-            Customer confidence is easily lost. 
-            Outdated software or broken features will cause website visitors 
-            to doubt your business is trustworthy and professional.
+            People trust businesses that feel professional.
+            Without a website, you risk losing potential clients who expect a website and want to check out your website before calling you.
           </Text>
         </div>
         <div class="flex flex-col gap-8">
-          <H3 color="spark">Performance</H3>
+          <H3 color="cable_shade_2">Less reach on local search</H3>
           <Text>
-            Over time, unmaintained websites slow down and features break, 
-            leading to a poor visitor experience. 
-            This directly affects conversion rates.
+            When you have a website linked on your Google Business Profile, 
+            Google is more likely to show your business listing to more people searching for your services. 
+            Without a website, you lose out on that benefit.
           </Text>
         </div>
       </div>
     </div>
   </section>
-  <section class="flex flex-col items-start md:items-center px-32 md:px-53 lg:px-59 py-53 md:py-95 gap-32 md:gap-59 bg-charcoal">
-    <H2 color="electric">What you’ll get from my support plans</H2>
-    <div class="grow-1 flex flex-col lg:grid lg:grid-cols-2 gap-20 md:gap-22 p-20 md:p-0 bg-blue md:bg-[initial] rounded-md md:rounded-none border-[1.5px] border-electric md:border-none max-w-840 lg:max-w-1281">
-      <div class="flex flex-col gap-5 md:gap-9 md:p-36 md:bg-blue md:border-[1.5px] md:border-electric md:rounded-md">
-        <H3 color="electric">Peace of Mind<span class="md:hidden">:</span></H3>
-        <Text class="text-parchment">
-          I care for your website as if it were my own, making sure it runs smoothly. 
-          You get peace of mind, while I fix any issues that occur.
-        </Text>
-      </div>
-      <div class="flex flex-col gap-5 md:gap-9 md:p-36 md:bg-blue md:border-[1.5px] md:border-electric md:rounded-md">
-        <H3 color="electric">High-Performance<span class="md:hidden">:</span></H3>
-        <Text class="text-parchment">
-          Your website performance stays top-notch. I fix broken features, perform backups, and update the software. 
-          Plus, your website loads fast with the high-quality website hosting included.
-        </Text>
-      </div>
-      <div class="flex flex-col gap-5 md:gap-9 md:p-36 md:bg-blue md:border-[1.5px] md:border-electric md:rounded-md">
-        <H3 color="electric">Clear Communication<span class="md:hidden">:</span></H3>
-        <Text class="text-parchment">
-          I send you a regular report email about your website. 
-          This includes a detailed performance analysis so you fully understand how your website is doing.
-        </Text>
-      </div>
-      <div class="flex flex-col gap-5 md:gap-9 md:p-36 md:bg-blue md:border-[1.5px] md:border-electric md:rounded-md">
-        <H3 color="electric">Content Updates<span class="md:hidden">:</span></H3>
-        <Text class="text-parchment">
-          Whenever you need something changed on your website, I update it for you. 
-          This makes it easy to keep your website fresh and engaging for your customers.
-        </Text>
-      </div>
-    </div>
-  </section>
-  <section class="flex flex-col items-center px-32 md:px-53 lg:px-59 py-53 md:py-95 gap-53 md:gap-95">
-    <div class="flex flex-col items-center gap-36 md:gap-59">
-
-      <H2>Website support</H2>
-      <Text>I offer two support plans depending on your website’s platform.</Text>
-      <div class="w-full flex flex-col items-center gap-22 md:gap-36">
-        <div class="w-full flex flex-col bg-blue gap-59 px-20 md:px-36 py-36 rounded-md max-w-360 md:max-w-480">
-          <div class="flex flex-col gap-36">
-            <div class="flex flex-col items-center gap-9">
-              <h3 class="text-parchment font-semibold inline-flex items-end">
-                <span class="text-23 md:text-36">$80</span>
-                <span class="text-16/[120%] md:text-23 pb-3 md:pb-4">&nbsp;/ month</span>
-              </h3>
+  <section class="flex flex-col items-center px-32 md:px-53 py-95 gap-95 bg-charcoal">
+    <div class="grow-1 flex flex-col items-center gap-59 lg:gap-95 max-w-559 lg:max-w-633">
+      <H2 class="text-center text-electric">Starter website design</H2>
+      <div class="flex flex-col items-center gap-59">
+        <div class="flex flex-col items-center gap-36">
+          <div role="radiogroup" aria-label="Payment type" class="switch-wrapper relative inline-flex p-8 rounded-full bg-blue">
+            <input id="monthly" class="absolute -left-9999" type="radio" name="switch" checked>
+            <input id="one-time" class="absolute -left-9999" type="radio" name="switch" >
+            <label for="monthly" class="text-center font-semibold text-14 lg:text-16 z-1 min-w-105 lg:min-w-128 cursor-pointer rounded-full transition-color transition-background ease-out duration-150 py-5 lg:py-9 px-21 lg:px-28 text-parchment hover:bg-charcoal/25">Monthly</label>
+            <label for="one-time" class="text-center font-semibold text-14 lg:text-16 z-1 min-w-105 lg:min-w-128 cursor-pointer rounded-full transition-color transition-background ease-out duration-150 py-5 lg:py-9 px-21 lg:px-28 text-parchment hover:bg-charcoal/25">One-Time</label>
+            <span class="highlighter absolute top-8 left-8 w-[calc(50%-0.5rem)] h-[calc(100%-1rem)] rounded-full bg-parchment transition-transform ease-out duration-150"></span>
+          </div>
+          <div class="flex flex-col gap-20 md:gap-36 px-20 md:px-36 py-32 md:py-36 bg-blue border-2 border-electric rounded-md">
+            <div id="one-time-price" class="hidden flex flex-col items-center gap-8">
+              <Text class="text-center text-parchment font-semibold">Starting at</Text>
+              <p class="text-23 md:text-28 lg:text-36 text-parchment font-semibold">$500</p>
+              <Text class="text-parchment text-center">(One-time cost)</Text>
             </div>
-            <div class="toggle-group flex flex-col gap-22 md:gap-32">
-              <PricingCardItem title="Website Hosting">
-                <svg slot="icon" class="w-24 h-24 md:w-32 md:h-32" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <mask id="mask0_3881_14798" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="32" height="32">
-                  <rect width="32" height="32" fill="#D9D9D9"/>
-                  </mask>
-                  <g mask="url(#mask0_3881_14798)">
-                  <path d="M10 8C9.44444 8 8.97222 8.19444 8.58333 8.58333C8.19444 8.97222 8 9.44444 8 10C8 10.5556 8.19444 11.0278 8.58333 11.4167C8.97222 11.8056 9.44444 12 10 12C10.5556 12 11.0278 11.8056 11.4167 11.4167C11.8056 11.0278 12 10.5556 12 10C12 9.44444 11.8056 8.97222 11.4167 8.58333C11.0278 8.19444 10.5556 8 10 8ZM10 21.3333C9.44444 21.3333 8.97222 21.5278 8.58333 21.9167C8.19444 22.3056 8 22.7778 8 23.3333C8 23.8889 8.19444 24.3611 8.58333 24.75C8.97222 25.1389 9.44444 25.3333 10 25.3333C10.5556 25.3333 11.0278 25.1389 11.4167 24.75C11.8056 24.3611 12 23.8889 12 23.3333C12 22.7778 11.8056 22.3056 11.4167 21.9167C11.0278 21.5278 10.5556 21.3333 10 21.3333ZM5.33333 4H26.6667C27.0444 4 27.3611 4.12778 27.6167 4.38333C27.8722 4.63889 28 4.95556 28 5.33333V14.6667C28 15.0444 27.8722 15.3611 27.6167 15.6167C27.3611 15.8722 27.0444 16 26.6667 16H5.33333C4.95556 16 4.63889 15.8722 4.38333 15.6167C4.12778 15.3611 4 15.0444 4 14.6667V5.33333C4 4.95556 4.12778 4.63889 4.38333 4.38333C4.63889 4.12778 4.95556 4 5.33333 4ZM6.66667 6.66667V13.3333H25.3333V6.66667H6.66667ZM5.33333 17.3333H26.6667C27.0444 17.3333 27.3611 17.4611 27.6167 17.7167C27.8722 17.9722 28 18.2889 28 18.6667V28C28 28.3778 27.8722 28.6944 27.6167 28.95C27.3611 29.2056 27.0444 29.3333 26.6667 29.3333H5.33333C4.95556 29.3333 4.63889 29.2056 4.38333 28.95C4.12778 28.6944 4 28.3778 4 28V18.6667C4 18.2889 4.12778 17.9722 4.38333 17.7167C4.63889 17.4611 4.95556 17.3333 5.33333 17.3333ZM6.66667 20V26.6667H25.3333V20H6.66667Z" fill="#FFF7EB"/>
-                  </g>
-                </svg>
-                You get high-performing website hosting so your website stays online and loads quickly.
-              </PricingCardItem>
-              <PricingCardItem title="Analytics Software">
-                <svg slot="icon" class="w-24 h-24 md:w-32 md:h-32" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <mask id="mask0_3900_16285" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="32" height="32">
-                  <rect width="32" height="32" fill="#D9D9D9"/>
-                  </mask>
-                  <g mask="url(#mask0_3900_16285)">
-                  <path d="M10.6667 18.2001V8.00008H14.6667V18.2001L12.6667 16.3334L10.6667 18.2001ZM17.3333 20.2001V2.66675H21.3333V16.2001L17.3333 20.2001ZM4 24.8001V13.3334H8V20.8001L4 24.8001ZM4 28.0668L12.6 19.4668L17.3333 23.5334L24.8 16.0667H22.6667V13.4001H29.3333V20.0668H26.6667V17.9334L17.4667 27.1334L12.7333 23.0668L7.73333 28.0668H4Z" fill="#FFF7EB"/>
-                  </g>
-                </svg>
-                I include premium website analytics software so you can monitor your website traffic effectively.
-              </PricingCardItem>
-              <PricingCardItem title="Unlimited Content Updates">
-                <svg slot="icon" class="w-24 h-24 md:w-32 md:h-32" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <mask id="mask0_3900_16290" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="32" height="32">
-                  <rect width="32" height="32" fill="#D9D9D9"/>
-                  </mask>
-                  <g mask="url(#mask0_3900_16290)">
-                  <path d="M7.33333 23.3334C5.28889 23.3334 3.55556 22.6223 2.13333 21.2001C0.711111 19.7779 0 18.0445 0 16.0001C0 13.9556 0.711111 12.2223 2.13333 10.8001C3.55556 9.37786 5.28889 8.66675 7.33333 8.66675C8.15556 8.66675 8.94444 8.81119 9.7 9.10008C10.4556 9.38897 11.1333 9.80008 11.7333 10.3334L14 12.4001L12 14.2001L9.93333 12.3334C9.57778 12.0223 9.17778 11.7779 8.73333 11.6001C8.28889 11.4223 7.82222 11.3334 7.33333 11.3334C6.04444 11.3334 4.94444 11.789 4.03333 12.7001C3.12222 13.6112 2.66667 14.7112 2.66667 16.0001C2.66667 17.289 3.12222 18.389 4.03333 19.3001C4.94444 20.2112 6.04444 20.6667 7.33333 20.6667C7.82222 20.6667 8.28889 20.5779 8.73333 20.4001C9.17778 20.2223 9.57778 19.9779 9.93333 19.6667L20.2667 10.3334C20.8667 9.80008 21.5444 9.38897 22.3 9.10008C23.0556 8.81119 23.8444 8.66675 24.6667 8.66675C26.7111 8.66675 28.4444 9.37786 29.8667 10.8001C31.2889 12.2223 32 13.9556 32 16.0001C32 18.0445 31.2889 19.7779 29.8667 21.2001C28.4444 22.6223 26.7111 23.3334 24.6667 23.3334C23.8444 23.3334 23.0556 23.189 22.3 22.9001C21.5444 22.6112 20.8667 22.2001 20.2667 21.6667L18 19.6001L20 17.8001L22.0667 19.6667C22.4222 19.9779 22.8222 20.2223 23.2667 20.4001C23.7111 20.5779 24.1778 20.6667 24.6667 20.6667C25.9556 20.6667 27.0556 20.2112 27.9667 19.3001C28.8778 18.389 29.3333 17.289 29.3333 16.0001C29.3333 14.7112 28.8778 13.6112 27.9667 12.7001C27.0556 11.789 25.9556 11.3334 24.6667 11.3334C24.1778 11.3334 23.7111 11.4223 23.2667 11.6001C22.8222 11.7779 22.4222 12.0223 22.0667 12.3334L11.7333 21.6667C11.1333 22.2001 10.4556 22.6112 9.7 22.9001C8.94444 23.189 8.15556 23.3334 7.33333 23.3334Z" fill="#FFF7EB"/>
-                  </g>
-                </svg>
-                I take care of your everyday website updates: text changes, photo swaps, and more. Just let me know, and I'll handle it for you.
-              </PricingCardItem>
-              <PricingCardItem title="Software Updates">
-                <svg slot="icon" class="w-24 h-24 md:w-32 md:h-32" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <mask id="mask0_3900_16295" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="32" height="32">
-                  <rect width="32" height="32" fill="#D9D9D9"/>
-                  </mask>
-                  <g mask="url(#mask0_3900_16295)">
-                  <path d="M6.80065 21.3999C6.31176 20.5555 5.9451 19.6888 5.70065 18.7999C5.45621 17.911 5.33398 16.9999 5.33398 16.0666C5.33398 13.0888 6.36732 10.5555 8.43398 8.46659C10.5007 6.3777 13.0229 5.33325 16.0007 5.33325H16.234L14.1007 3.19992L15.9673 1.33325L21.3007 6.66659L15.9673 11.9999L14.1007 10.1333L16.234 7.99992H16.0007C13.7784 7.99992 11.8895 8.78325 10.334 10.3499C8.77843 11.9166 8.00065 13.8221 8.00065 16.0666C8.00065 16.6444 8.06732 17.211 8.20065 17.7666C8.33398 18.3221 8.53398 18.8666 8.80065 19.3999L6.80065 21.3999ZM16.034 30.6666L10.7007 25.3333L16.034 19.9999L17.9007 21.8666L15.7673 23.9999H16.0007C18.2229 23.9999 20.1118 23.2166 21.6673 21.6499C23.2229 20.0833 24.0007 18.1777 24.0007 15.9333C24.0007 15.3555 23.934 14.7888 23.8007 14.2333C23.6673 13.6777 23.4673 13.1333 23.2007 12.5999L25.2007 10.5999C25.6895 11.4444 26.0562 12.311 26.3007 13.1999C26.5451 14.0888 26.6673 14.9999 26.6673 15.9333C26.6673 18.911 25.634 21.4444 23.5673 23.5333C21.5007 25.6221 18.9784 26.6666 16.0007 26.6666H15.7673L17.9007 28.7999L16.034 30.6666Z" fill="#FFF7EB"/>
-                  </g>
-                </svg>
-                I update your website regularly to keep it running smoothly and securely.
-              </PricingCardItem>
-              <PricingCardItem title="Website Backups">
-                <svg slot="icon" class="w-24 h-24 md:w-32 md:h-32" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <mask id="mask0_3900_16300" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="32" height="32">
-                  <rect width="32" height="32" fill="#D9D9D9"/>
-                  </mask>
-                  <g mask="url(#mask0_3900_16300)">
-                  <path d="M13.8007 22.6666L21.334 15.1333L19.4007 13.1999L13.7673 18.8333L10.9673 16.0333L9.06732 17.9333L13.8007 22.6666ZM8.66732 26.6666C6.6451 26.6666 4.91732 25.9666 3.48398 24.5666C2.05065 23.1666 1.33398 21.4555 1.33398 19.4333C1.33398 17.6999 1.85621 16.1555 2.90065 14.7999C3.9451 13.4444 5.31176 12.5777 7.00065 12.1999C7.55621 10.1555 8.66732 8.49992 10.334 7.23325C12.0007 5.96659 13.8895 5.33325 16.0007 5.33325C18.6007 5.33325 20.8062 6.23881 22.6173 8.04992C24.4284 9.86103 25.334 12.0666 25.334 14.6666C26.8673 14.8444 28.1395 15.5055 29.1507 16.6499C30.1618 17.7944 30.6673 19.1333 30.6673 20.6666C30.6673 22.3333 30.084 23.7499 28.9173 24.9166C27.7507 26.0833 26.334 26.6666 24.6673 26.6666H8.66732ZM8.66732 23.9999H24.6673C25.6007 23.9999 26.3895 23.6777 27.034 23.0333C27.6784 22.3888 28.0007 21.5999 28.0007 20.6666C28.0007 19.7333 27.6784 18.9444 27.034 18.2999C26.3895 17.6555 25.6007 17.3333 24.6673 17.3333H22.6673V14.6666C22.6673 12.8221 22.0173 11.2499 20.7173 9.94992C19.4173 8.64992 17.8451 7.99992 16.0007 7.99992C14.1562 7.99992 12.584 8.64992 11.284 9.94992C9.98398 11.2499 9.33398 12.8221 9.33398 14.6666H8.66732C7.37843 14.6666 6.27843 15.1221 5.36732 16.0333C4.45621 16.9444 4.00065 18.0444 4.00065 19.3333C4.00065 20.6221 4.45621 21.7221 5.36732 22.6333C6.27843 23.5444 7.37843 23.9999 8.66732 23.9999Z" fill="#FFF7EB"/>
-                  </g>
-                </svg>                
-                Your website’s data is stored securely on the cloud so nothing is lost.
-              </PricingCardItem>
-              <PricingCardItem title="Auto-Updating Privacy Policies">                
-                <svg slot="icon" class="w-24 h-24 md:w-32 md:h-32" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <mask id="mask0_3900_16305" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="32" height="32">
-                  <rect width="32" height="32" fill="#D9D9D9"/>
-                  </mask>
-                  <g mask="url(#mask0_3900_16305)">
-                  <path d="M9.33333 22.6667H18.6667V20H9.33333V22.6667ZM9.33333 17.3333H22.6667V14.6667H9.33333V17.3333ZM9.33333 12H22.6667V9.33333H9.33333V12ZM6.66667 28C5.93333 28 5.30556 27.7389 4.78333 27.2167C4.26111 26.6944 4 26.0667 4 25.3333V6.66667C4 5.93333 4.26111 5.30556 4.78333 4.78333C5.30556 4.26111 5.93333 4 6.66667 4H25.3333C26.0667 4 26.6944 4.26111 27.2167 4.78333C27.7389 5.30556 28 5.93333 28 6.66667V25.3333C28 26.0667 27.7389 26.6944 27.2167 27.2167C26.6944 27.7389 26.0667 28 25.3333 28H6.66667ZM6.66667 25.3333H25.3333V6.66667H6.66667V25.3333Z" fill="#FFF7EB"/>
-                  </g>
-                </svg>
-                You get auto-updating privacy policies to keep your website compliant with official regulations.
-              </PricingCardItem>
-              <PricingCardItem title="Monthly Website Report">
-                <svg slot="icon" class="w-24 h-24 md:w-32 md:h-32" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <mask id="mask0_3900_16310" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="32" height="32">
-                  <rect width="32" height="32" fill="#D9D9D9"/>
-                  </mask>
-                  <g mask="url(#mask0_3900_16310)">
-                  <path d="M6.66667 27.9999C5.93333 27.9999 5.30556 27.7388 4.78333 27.2166C4.26111 26.6944 4 26.0666 4 25.3333V6.66658C4 5.93325 4.26111 5.30547 4.78333 4.78325C5.30556 4.26103 5.93333 3.99992 6.66667 3.99992H12.2333C12.4778 3.22214 12.9556 2.58325 13.6667 2.08325C14.3778 1.58325 15.1556 1.33325 16 1.33325C16.8889 1.33325 17.6833 1.58325 18.3833 2.08325C19.0833 2.58325 19.5556 3.22214 19.8 3.99992H25.3333C26.0667 3.99992 26.6944 4.26103 27.2167 4.78325C27.7389 5.30547 28 5.93325 28 6.66658V25.3333C28 26.0666 27.7389 26.6944 27.2167 27.2166C26.6944 27.7388 26.0667 27.9999 25.3333 27.9999H6.66667ZM6.66667 25.3333H25.3333V6.66658H22.6667V10.6666H9.33333V6.66658H6.66667V25.3333ZM16.95 6.28325C17.2056 6.0277 17.3333 5.71103 17.3333 5.33325C17.3333 4.95547 17.2056 4.63881 16.95 4.38325C16.6944 4.1277 16.3778 3.99992 16 3.99992C15.6222 3.99992 15.3056 4.1277 15.05 4.38325C14.7944 4.63881 14.6667 4.95547 14.6667 5.33325C14.6667 5.71103 14.7944 6.0277 15.05 6.28325C15.3056 6.53881 15.6222 6.66658 16 6.66658C16.3778 6.66658 16.6944 6.53881 16.95 6.28325Z" fill="#FFF7EB"/>
-                  </g>
-                </svg>
-                I will send you a detailed monthly report on your website’s traffic, performance and more.
-              </PricingCardItem>
+            <div id="monthly-price" class="flex flex-col items-center gap-8">
+              <Text class="text-center text-parchment font-semibold">Starting at</Text>
+              <div class="flex items-end gap-5 md:gap-8">
+                <p class="text-23 md:text-28 lg:text-36 text-parchment font-semibold">$99</p>
+                <p class="text-16/[120%] md:text-19/[120%] lg:text-23 text-parchment font-semibold pb-2 md:pb-4">/ month</p>
+              </div>
+              <Text class="text-parchment text-center">(For 6 months)</Text>
+            </div>
+            <div class="flex flex-col gap-21">
+              <div class="flex flex-row gap-9">
+                <svg class='shrink-0 md:w-32 md:h-32' xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFF7EB"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                <div class="flex flex-col gap-2 md:py-1 lg:py-0">
+                  <h3 class="text-16 md:text-19 lg:text-21 font-semibold text-electric">Clean template design</h3>
+                  <p class="text-parchment text-16 lg:text-19">
+                    A website created from a pre-built layout customized with your logo, colors, and business info.
+                  </p>
+                </div>
+              </div>
+              <div class="flex flex-row gap-9">
+                <svg class='shrink-0 md:w-32 md:h-32' xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFF7EB"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                <div class="flex flex-col gap-2 md:py-1 lg:py-0">
+                  <h3 class="text-16 md:text-19 lg:text-21 font-semibold text-electric">Mobile-friendly website</h3>
+                  <p class="text-parchment text-16 lg:text-19">
+                    You'll get a website that is readable, usable and good-looking on small screen sizes.
+                  </p>
+                </div>
+              </div>
+              <div class="flex flex-row gap-9">
+                <svg class='shrink-0 md:w-32 md:h-32' xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFF7EB"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                <div class="flex flex-col gap-2 md:py-1 lg:py-0">
+                  <h3 class="text-16 md:text-19 lg:text-21 font-semibold text-electric">Fast-loading website</h3>
+                  <p class="text-parchment text-16 lg:text-19">
+                    Your website will be built with clean, lightweight code, making it load super fast (much faster than normal DIY websites).
+                  </p>
+                </div>
+              </div>
+              <div class="flex flex-row gap-9">
+                <svg class='shrink-0 md:w-32 md:h-32' xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFF7EB"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                <div class="flex flex-col gap-2 md:py-1 lg:py-0">
+                  <h3 class="text-16 md:text-19 lg:text-21 font-semibold text-electric">Quick turnaround</h3>
+                  <p class="text-parchment text-16 lg:text-19">
+                    You can get your website launched in 2-3 weeks once I have your business info and photos.
+                  </p>
+                </div>
+              </div>
+              <div class="flex flex-row gap-9">
+                <svg class='shrink-0 md:w-32 md:h-32' xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFF7EB"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                <div class="flex flex-col gap-2 md:py-1 lg:py-0">
+                  <h3 class="text-16 md:text-19 lg:text-21 font-semibold text-electric">Analytics setup</h3>
+                  <p class="text-parchment text-16 lg:text-19">
+                    I add analytics to your website so you know how many visitors the website gets and which pages perform the best.
+                  </p>
+                </div>
+              </div>
+              <div class="flex flex-row gap-9">
+                <svg class='shrink-0 md:w-32 md:h-32' xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFF7EB"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                <div id="one-time-hosting" class="hidden flex flex-col gap-2 md:py-1 lg:py-0">
+                  <h3 class="text-16 md:text-19 lg:text-21 font-semibold text-electric">One month of hosting</h3>
+                  <p class="text-parchment text-16 lg:text-19">
+                    For the one-time payment option, I cover the website hosting costs for 1 month after the website is launched (and $25/month after that).
+                  </p>
+                </div>
+                <div id="monthly-hosting" class="flex flex-col gap-2 md:py-1 lg:py-0">
+                  <h3 class="text-16 md:text-19 lg:text-21 font-semibold text-electric">Hosting is included</h3>
+                  <p class="text-parchment text-16 lg:text-19">
+                    The website hosting costs are included during the 6 months of the monthly payment plan (and $25/month after that).
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
-          <Button link="/get-website-support/" color="parchment" class="md:self-center" data-umami-event="middle-section-btn-1">Get started</Button>
         </div>
-        <Text>For custom-built websites</Text>
+        <Button fixedWidth={{ isFixed: true, maxWidthClass: 'max-w-259' }} link="/get-estimate/" data-umami-event="middle-section-btn-1">Get a free estimate</Button>
       </div>
-
+      <div class="self-stretch toggle-group flex flex-col gap-20 md:gap-36">
+        <ServiceDetailsToggle title="Pricing details">
+          <p>
+            Price may vary if the project is more complicated, if you need any special features, or if you require more than 6 pages.
+          </p>
+          <p>
+            After determining your project needs, I give you a quote. Then you’ll approve it before the project starts. There will be no hidden costs.
+          </p>
+        </ServiceDetailsToggle>
+        <ServiceDetailsToggle title="Hosting and software costs">
+          <p>
+            This website design service includes the website hosting costs for a certain period. If you choose the monthly payment option, I cover the hosting costs for the entire 12 months. 
+            If you choose the one-time payment option, hosting is included for 1 month after the website launch.
+          </p>
+          <p>
+            After that, the costs are simple: $25/month for hosting + software
+          </p>
+          <p>
+            (The hosting costs are included in <a href="/website-support-plans/" class="underline hover:no-underline focus:no-underline focus-visible:no-underline" data-umami-event="support-link-1">my website support service</a> as well.)
+          </p>
+        </ServiceDetailsToggle>
+      </div>      
     </div>
-    <div class="grow-1 flex flex-col gap-22 md:gap-36 max-w-1032">
-      <H3 class="text-center">Supporting WordPress Websites</H3>
-      <div class="flex flex-col gap-22">
-        <Text>
-          If your website is built with WordPress or another platform, I'm glad to support it. 
-          My support plan for these websites starts at <span class="font-semibold">$125/month</span>. Here's why:
-        </Text>
-        <ul class="list-decimal list-inside text-16 md:text-19 lg:text-21 ms-9">
-          <li>WordPress and similar platforms require more frequent software updates to stay secure and functional.</li>
-          <li>Reliable, fast hosting for these sites is more expensive.</li>
-          <li>I include security and performance monitoring to keep everything running smoothly.</li>
-        </ul>
-        <Text>
-          For websites that are especially large or complex, I'll provide a custom quote.
-        </Text>
+    <div class="flex flex-col gap-36 py-53 md:py-95 md:px-59 border-y-2 border-electric max-w-559 md:max-w-705">
+      <H2 class="text-center" color='electric'>Free website support</H2>
+      <Text class='text-parchment'>
+        I provide you with <span class="font-semibold">unlimited support for 1 month</span> after the launch of your website. This means:
+      </Text>
+      <div class="flex flex-col gap-36">
+        <div class="flex flex-col gap-3 ps-21 md:ps-36 border-s-5 border-parchment rounded-md">
+          <Text class="text-electric font-semibold">Answers for questions</Text>
+          <Text class="text-parchment">Have a question about your website? Just ask me.</Text>
+        </div>
+        <div class="flex flex-col gap-3 ps-21 md:ps-36 border-s-5 border-parchment rounded-md">
+          <Text class="text-electric font-semibold">Fixing website issues</Text>
+          <Text class="text-parchment">If there is something wrong with your website, I will fix it.</Text>
+        </div>
+        <div class="flex flex-col gap-3 ps-21 md:ps-36 border-s-5 border-parchment rounded-md">
+          <Text class="text-electric font-semibold">Content updates</Text>
+          <Text class="text-parchment">When you need your website updated, just ask me. (This is only for regular content updates, not major redesigns)</Text>
+        </div>
       </div>
-    </div>
-  </section>
-  <CTASection>
-    <div class="flex flex-col gap-20 lg:gap-22">
-      <H2>Got questions for me?</H2>
-      <Text>
-        We’d love to hear from you, so feel free to reach out, and I’ll get back to you!
+      <Text class='text-parchment text-center mt-23 text-pretty'>
+        <i>Want to continue having website support after the first month?</i> <br />
+        <a href="/website-support-plans/" class="leading-[175%] text-electric hover:underline focus:underline focus-visible:underline" data-umami-event="support-link-2">
+          Check out my website support service.
+        </a>
       </Text>
     </div>
-    <Button class="self-start" link="/contact-webcharged/" data-umami-event="page-bottom-cta-btn">Reach out to me</Button>
-  </CTASection>
-  <section class="flex justify-center px-32 md:px-53 lg:px-59 py-53 md:py-95">
-    <div class="grow-1 flex flex-col gap-32 md:gap-36 max-w-1281">
-      <H2>Frequently asked questions</H2>
-      <div class="toggle-group flex flex-col">
-        {FAQQuestions.map((faq) => (
-          <FAQ title={faq.title} >
-            {faq.content.map((block) => (
-              <p set:html={block} />
-            ))}
-          </FAQ>
-        ))}
+  </section>
+  <section class="relative flex justify-center items-center px-32 md:px-53 lg:px-59 py-53 md:py-85 lg:py-154 overflow-hidden">
+    <div class="flex flex-col-reverse md:flex-row items-center justify-center md:justify-between gap-36 w-full max-w-1281">
+      <div class="flex flex-col items-center md:items-start max-w-400 md:max-w-none gap-32 lg:gap-36">
+        <div class="flex flex-col gap-20 lg:gap-22">
+          <H2 class="text-center md:text-start text-pretty">Request your free estimate today</H2>
+          <Text class="max-w-720">
+            Just answer a few questions, and I can send you an estimate of how much your starter website will cost. I typically respond in 1 business day.
+          </Text>
+        </div>
+        <Button link="/get-estimate/" data-umami-event="page-bottom-cta-btn">Get your estimate</Button>
       </div>
+
+      <img class="rounded-md headshot-2-owner w-120 h-150 md:w-200 md:h-250" src="/images/headshot-2-owner-jakin-stahl.webp" alt="Headshot of the owner Jakin Stahl" width="200" height="250" loading="lazy">
     </div>
   </section>
   <script>
     import '../scripts/toggle-script.js';
+    import '../scripts/toggle-webdesign-price.js';
   </script>
 </MainLayout>
 <style>
@@ -397,4 +323,33 @@ const FAQQuestions = [
         align-items: center;
     }
 }
+
+  .switch-wrapper [type="radio"]:checked#one-time ~ label[for="one-time"],
+  .switch-wrapper [type="radio"]:checked#monthly ~ label[for="monthly"] {
+    color: var(--color-charcoal);
+  }
+  .switch-wrapper [type="radio"]:checked#one-time ~ label[for="one-time"]:hover,
+  .switch-wrapper [type="radio"]:checked#monthly ~ label[for="monthly"]:hover {
+    background: transparent;
+  }
+  .switch-wrapper
+    [type="radio"]:checked#monthly
+    + label[for="one-time"]
+    ~ .highlighter {
+    transform: none;
+  }
+  .switch-wrapper
+    [type="radio"]:checked#one-time
+    + label[for="monthly"]
+    ~ .highlighter {
+    transform: translateX(100%);
+  }
+  .switch-wrapper:has([type="radio"]#monthly:focus-visible) label[for="monthly"] {
+    outline: 2px solid var(--color-electric);
+    outline-offset: .5rem;
+  }
+  .switch-wrapper:has([type="radio"]#one-time:focus-visible) label[for="one-time"] {
+    outline: 2px solid var(--color-electric);
+    outline-offset: .5rem;
+  }
 </style>
