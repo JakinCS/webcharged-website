@@ -27,10 +27,8 @@ form.addEventListener('submit', async (e) => {
     const { data: result, error } = await actions.submitEstimate(data);
 
     if (!error && result?.success) {
-      status.textContent = '✓ Message sent! I\'ll get back to you soon.';
-      form.reset();
-      handleBackButtonClick();
       window.umami?.track('estimate-form-submitted');
+      window.location.assign('/estimate-request-thank-you/');
     } else {
       status.textContent = error?.message || 'Something went wrong. Please try again.';
       if (!status.hasAttribute("data-error")) status.setAttribute("data-error", "")
