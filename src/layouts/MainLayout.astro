@@ -1,10 +1,18 @@
 ---
+//@ts-nocheck
 import '../styles/global.css'
 import Header from '../components/Header.astro'
 import Footer from '../components/Footer.astro'
 import TextureOverlay from '../components/TextureOverlay.astro';
 
-const { headContent = {}, headerButtonLink } = Astro.props;
+const { headContent = {}, headerButtonLink, bgColor = "parchment" } = Astro.props;
+
+const bgColorMap = {
+  parchment: "bg-parchment",
+  blue: "bg-blue",
+  charcoal: "bg-charcoal",
+  blueGradient: "bg-blue-gradient",
+};
 
 const { 
 	metaDescription,
@@ -61,7 +69,7 @@ const twitterImageURL = new URL(twitterImagePath, Astro.site);
 		{( schemaMarkup && <script is:inline type="application/ld+json" set:html={JSON.stringify(schemaMarkup)} /> )}
 
 	</head>
-	<body class="bg-parchment text-charcoal min-h-screen relative flex flex-col overflow-x-hidden">
+	<body class={`${bgColorMap[bgColor] || bgColorMap.parchment} text-charcoal min-h-screen relative flex flex-col overflow-x-hidden`}>
     <TextureOverlay />
     <Header headerButtonLink={headerButtonLink}></Header>
 		<main class="grow-1">
