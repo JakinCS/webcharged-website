@@ -1,13 +1,21 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "webcharged-website",
+  "name": "webchargedsolutions",
   "main": "@astrojs/cloudflare/entrypoints/server",
   "compatibility_date": "2026-12-09",
   "assets": {
     "binding": "ASSETS",
     "directory": "./dist/client"
   },
+  "vars": {
+    "TO_EMAIL": "jakin@webchargedsolutions.com"
+  },
+  "previews": {
+    "vars": {
+      "TO_EMAIL": "jakin@webchargedsolutions.com"
+    },
+  },
   "observability": {
-    "enabled": true
+    "enabled": false
   }
 }
