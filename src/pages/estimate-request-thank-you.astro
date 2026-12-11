@@ -1,0 +1,32 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+import H1 from "../components/text/H1.astro";
+import Text from "../components/text/Text.astro";
+import Button from "../components/Button.astro";
+
+const headContent = {
+  metaTitle: "WebCharged | Thank You for Submitting Your Request",
+}
+
+---
+
+<MainLayout headContent={headContent} bgColor="blueGradient">
+  <section class="flex justify-center px-32 md:px-53 lg:px-59 py-95 md:py-154 lg:py-249">
+    <div class="w-fit flex flex-col gap-53 md:gap-59">
+      <div class="flex flex-col gap-32 md:gap-32">
+        <H1>
+          Your estimate request has been sent!
+        </H1>
+        <div class="flex flex-col gap-9">
+            <Text class="text-parchment">
+            Thank you for sending me information about your project.
+            </Text>
+            <Text class="text-parchment">
+            I will take a look at what you provided and get back to you in within 1 business day.
+            </Text>
+        </div>
+      </div>
+      <Button class="self-start" href="/" data-umami-event="return-home-btn">Return to the homepage</Button>
+    </div>
+  </section>
+</MainLayout>
