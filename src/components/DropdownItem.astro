@@ -12,8 +12,9 @@ const pageUrl = Astro.url.pathname;
   [[data-open]_&]:visible [[data-open]_&]:opacity-100" aria-hidden="true" aria-labelledby="header-menu-dropdown-link">
 
     <ul class="flex flex-col shrink-0 gap-9 p-22 pe-36 bg-charcoal rounded-md border-[1.5px] border-electric">
-      <MenuLink link="/custom-website-design/" color="white"  aria-current={pageUrl === "/custom-website-design/" ? "page" : undefined}>Website Design</MenuLink>
-      <MenuLink link="/website-support-plans/" color="white" aria-current={pageUrl === "/website-support-plans/" ? "page" : undefined}>Website Support</MenuLink>
+      <MenuLink link="/custom-website-design/"  aria-current={pageUrl === "/custom-website-design/" ? "page" : undefined}>Custom website design</MenuLink>
+      <MenuLink link="/starter-business-website-design/"  aria-current={pageUrl === "/starter-business-website-design/" ? "page" : undefined}>Starter website design</MenuLink>
+      <MenuLink link="/website-support-plans/" aria-current={pageUrl === "/website-support-plans/" ? "page" : undefined}>Website support</MenuLink>
     </ul>
 
   </div>

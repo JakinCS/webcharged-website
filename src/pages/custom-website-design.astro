@@ -110,7 +110,7 @@ const schemaMarkup = {
           "name": "What do you need from me to get started?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "All you need to do is schedule a project planning call. We discuss the next steps on the call."
+            "text": "All you need to do is schedule a project planning call. I discuss the next steps on the call."
           }
         },
         {
@@ -118,7 +118,7 @@ const schemaMarkup = {
           "name": "What forms of payment do you accept?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We accept credit cards and bank transfers."
+            "text": "I accept credit cards and bank transfers."
           }
         },
         {
@@ -126,7 +126,7 @@ const schemaMarkup = {
           "name": "What if I change my mind?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "If you change your mind, you can cancel the project, and we’ll refund you 100% of your money. Just make sure you cancel at least 2 weeks before the project starts."
+            "text": "If you change your mind, you can cancel the project, and I’ll refund you 100% of your money. Just make sure you cancel at least 2 weeks before the project starts."
           }
         },
         {
@@ -134,7 +134,7 @@ const schemaMarkup = {
           "name": "What happens if I make a late payment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We understand that certain circumstances can cause late payments. So we give a grace period of 7 days to complete the payment. After that, we add a 10% fee to the amount due."
+            "text": "I understand that certain circumstances can cause late payments. So I give a grace period of 7 days to complete the payment. After that, I add a 10% fee to the amount due."
           }
         },
       ]
@@ -147,7 +147,7 @@ const headContent = {
   metaDescription: 'Web design service for small businesses based in Yuma, AZ. A simple process to build a successful website that increases your profits.',
   schemaMarkup,
   socialMediaImagePath: '/images/social/Website-Design-Facebook.jpg',
-  socialMediaImageDesc: "WebCharged. We provide custom website design that grows your small business.",
+  socialMediaImageDesc: "WebCharged. I provide custom website design that grows your small business.",
   twitterImagePath: '/images/social/Website-Design-Twitter.jpg',
 }
 
@@ -163,32 +163,32 @@ const FAQs = [
   {
     title: "What do you need from me to get started?",
     content: [
-      "All you need to do is schedule a project planning call. This is the first step. After that, we work on collecting from you all the information we need to complete the project."       
+      "All you need to do is schedule a project planning call. This is the first step. After that, I work on collecting from you all the information I need to complete the project."       
     ]
   },
   {
     title: "What forms of payment do you accept?",
     content: [
-      "We accept multiple payment methods. You can pay via credit card or bank transfer."       
+      "I accept multiple payment methods. You can pay via credit card or bank transfer."       
     ]
   },
   {
     title: "What if I change my mind?",
     content: [
-      "If you change your mind, you can cancel the project, and we’ll refund you 100% of your money. Just make sure you cancel at least 2 weeks before the project starts."       
+      "If you change your mind, you can cancel the project, and I’ll refund you 100% of your money. Just make sure you cancel at least 2 weeks before the project starts."       
     ]
   },
   {
     title: "What happens if I make a late payment?",
     content: [
-      "We understand that certain circumstances can cause late payments. So we give a grace period of 7 days to complete the payment. After that, we add a 10% fee to the amount due."       
+      "I understand that certain circumstances can cause late payments. So I give a grace period of 7 days to complete the payment. After that, I add a 10% fee to the amount due."       
     ]
   },
 ]
 
 ---
 
-<MainLayout headContent={headContent} headerButtonLink='#schedule-call-section'>
+<MainLayout headContent={headContent}>
   <section class="flex justify-center bg-blue-gradient px-32 md:px-53 lg:px-59 py-85 md:py-154">
     <div class="grow-1 flex flex-col gap-32 md:gap-36 max-w-1281">
       <div class="flex flex-col gap-20 md:gap-36">
@@ -196,7 +196,7 @@ const FAQs = [
           <img class="w-20 md:w-24" src="/icons/pin-white.svg" alt="location pin" width="24" height="24">
           <p class="text-16 md:text-21 text-parchment">Based in Yuma, Arizona.</p>
         </div>
-        <H1 class="max-w-400 md:max-w-500 lg:max-w-600">Custom Website Design for Small Businesses</H1>
+        <H1 class="max-w-400 md:max-w-450 lg:max-w-600">Custom website design for small businesses</H1>
         <div class="flex flex-col gap-14">
           <Text class="text-parchment max-w-420 md:max-w-480 lg:max-w-520">
             Get a high-performing website that actually convinces people to work with you instead of pushing them away.
@@ -206,7 +206,7 @@ const FAQs = [
           </Text>
         </div>
       </div>
-      <Button link="#schedule-call-section" class='self-start' data-umami-event="hero-cta-btn">Get started today</Button>
+      <Button link="/get-estimate/" class='self-start' data-umami-event="hero-cta-btn">Get a free estimate</Button>
     </div>
   </section>
   <section class="flex justify-center lg:px-95 overflow-hidden">
@@ -313,7 +313,7 @@ const FAQs = [
           <div class="flex flex-col gap-20">
             <Text class='text-parchment'>
               Are you tired of investing all your time into your website? 
-              Let us do the website design for you. 
+              Let me do the website design for you. 
               Then you can focus on doing what you do best. 
             </Text>
             <Text class='text-parchment'>
@@ -324,7 +324,7 @@ const FAQs = [
             <div class="flex flex-col p-9 ps-36 gap-8 border-s-8 border-parchment rounded-md">
               <h3 class="text-16 md:text-19 lg:text-21 font-semibold text-electric">Effective website content</h3>
               <Text class="text-parchment">
-                We will work together with you to create content that turns visitors into paying clients.
+                I will work together with you to create content that turns visitors into paying clients.
               </Text>
             </div>
             <div class="flex flex-col p-9 ps-36 gap-8 border-s-8 border-parchment rounded-md">
@@ -344,7 +344,7 @@ const FAQs = [
           </div>
 
         </div>
-        <Button class="self-center lg:self-start" link="#schedule-call-section" data-umami-event="middle-section-btn-1">Get started</Button>
+        <Button class="self-center lg:self-start" link="/get-estimate/" data-umami-event="middle-section-btn-1">Get your free estimate</Button>
       </div>
     </div>
   </section>
@@ -352,10 +352,10 @@ const FAQs = [
     <div class="relative flex flex-col gap-36 grow-1 max-w-1281">
       <H2>The formula for a perfect website</H2>
       <div class="flex flex-col gap-14 max-w-380 md:max-w-none">
-        <Text>We follow a 4-step formula to create a professional website, one that turns visitors into clients.</Text>
-        <Text>Learn more about how we use this process to create high-performing websites.</Text>
+        <Text>I follow a 4-step formula to create a professional website, one that turns visitors into clients.</Text>
+        <Text>Learn more about how I use this process to create high-performing websites.</Text>
       </div>
-      <Button class='self-start' link="/our-design-process/" data-umami-event="middle-section-btn-2">Learn about our process</Button>
+      <Button class='self-start' link="/my-design-process/" data-umami-event="middle-section-btn-2">Learn about my process</Button>
       <div class="absolute -right-120 md:-right-91 xl:-right-32 gray-lightning">
         <img class="w-270 lg:w-360 opacity-25" src="/images/black-lightning-bolt.svg" alt="Decorative black lightning bolt" width="615" height="1152" loading="lazy">
       </div>
@@ -365,7 +365,7 @@ const FAQs = [
     <H2 color="parchment">A new website with <span class="text-electric">little effort</span></H2>
     <div class="grow-1 flex flex-col gap-22 max-w-559 md:max-w-617">
       <Text class="text-parchment">
-        When you sign up for our website design service, you can get a new website with a <span class='text-electric font-semibold'>painless experience</span>.
+        When you sign up for my website design service, you can get a new website with a <span class='text-electric font-semibold'>painless experience</span>.
       </Text>
       <div class="flex flex-col gap-14">
         <div class="flex gap-18 ps-18">
@@ -374,7 +374,7 @@ const FAQs = [
               <circle cx="4" cy="4" r="4" fill="#FFF7EB"/>
             </svg>
           </div>
-          <Text class='text-parchment text-pretty'>We provide a structured workbook to gather the website content.</Text>
+          <Text class='text-parchment text-pretty'>I provide a structured workbook to gather the website content.</Text>
         </div>
         <div class="flex gap-18 ps-18">
           <div class="pt-8 md:pt-11 lg:pt-12">
@@ -382,7 +382,7 @@ const FAQs = [
               <circle cx="4" cy="4" r="4" fill="#FFF7EB"/>
             </svg>
           </div>
-          <Text class='text-parchment text-pretty'>We edit and refine the content to align with website best practices.</Text>
+          <Text class='text-parchment text-pretty'>I edit and refine the content to align with website best practices.</Text>
         </div>
         <div class="flex gap-18 ps-18">
           <div class="pt-8 md:pt-11 lg:pt-12">
@@ -390,16 +390,16 @@ const FAQs = [
               <circle cx="4" cy="4" r="4" fill="#FFF7EB"/>
             </svg>
           </div>
-          <Text class='text-parchment text-pretty'>We arrange the content in an engaging and effective way.</Text>
+          <Text class='text-parchment text-pretty'>I arrange the content in an engaging and effective way.</Text>
         </div>
       </div>
       <Text class="text-parchment">
-        And for any small tasks you need to complete, we will be there to help you.
+        And for any small tasks you need to complete, I will be there to help you.
       </Text>
     </div>
   </section>
   <section class="flex flex-col items-center px-32 md:px-53 lg:px-95 py-59 md:py-95 gap-53 md:gap-59">
-    <H2>Here's what we built for an Arizona business</H2>
+    <H2>Here's what I built for an Arizona business</H2>
     <div class="grow-1 w-full flex flex-col md:flex-row-reverse flex-wrap justify-center items-center gap-y-53 gap-x-95 max-w-1091">
       <div class="shrink-0 flex flex-col items-center gap-22 md:gap-36">
         <picture>
@@ -431,7 +431,7 @@ const FAQs = [
           They needed a site that would represent them professionally and give interested families a simple way to get started.
         </Text>
         <Text>
-          <span class="font-semibold">We built it from scratch</span>. The site covers their programs, curriculum, pricing, and the story behind the school. 
+          <span class="font-semibold">I built it from scratch</span>. The site covers their programs, curriculum, pricing, and the story behind the school. 
           Most importantly, it gives parents an easy way to schedule a tour (which is the main action that gets parents to enroll).
         </Text>
         <Text>
@@ -454,10 +454,12 @@ const FAQs = [
           </div>
           <div class="flex flex-col gap-20 md:gap-36 px-20 md:px-36 py-32 md:py-36 bg-blue border-2 border-electric rounded-md">
             <div id="one-time-price" class="hidden flex flex-col items-center gap-8">
-              <p class="text-23 md:text-28 lg:text-36 text-parchment font-semibold">$2995</p>
+              <Text class="text-center text-parchment font-semibold">Starting at</Text>
+              <p class="text-23 md:text-28 lg:text-36 text-parchment font-semibold">$2,995</p>
               <Text class="text-parchment text-center">(One-time cost)</Text>
             </div>
             <div id="monthly-price" class="flex flex-col items-center gap-8">
+              <Text class="text-center text-parchment font-semibold">Starting at</Text>
               <div class="flex items-end gap-5 md:gap-8">
                 <p class="text-23 md:text-28 lg:text-36 text-parchment font-semibold">$295</p>
                 <p class="text-16/[120%] md:text-19/[120%] lg:text-23 text-parchment font-semibold pb-2 md:pb-4">/ month</p>
@@ -470,16 +472,16 @@ const FAQs = [
                 <div class="flex flex-col gap-2 md:py-1 lg:py-0">
                   <h3 class="text-16 md:text-19 lg:text-21 font-semibold text-electric">Custom, engaging design</h3>
                   <p class="text-parchment text-16 lg:text-19">
-                    You get a custom-designed website, not a generic template. The design will fit your business and work to get you more clients.
+                    You get a custom-designed website, a design that fits your business and works to get you more clients.
                   </p>
                 </div>
               </div>
               <div class="flex flex-row gap-9">
                 <svg class='shrink-0 md:w-32 md:h-32' xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFF7EB"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
                 <div class="flex flex-col gap-2 md:py-1 lg:py-0">
-                  <h3 class="text-16 md:text-19 lg:text-21 font-semibold text-electric">Copy Optimization</h3>
+                  <h3 class="text-16 md:text-19 lg:text-21 font-semibold text-electric">Copy optimization</h3>
                   <p class="text-parchment text-16 lg:text-19">
-                    We refine and edit the content you provide for clarity and tailor it to get visitors to call you.
+                    I refine and edit the content you provide for clarity and tailor it to get visitors to call you.
                   </p>
                 </div>
               </div>
@@ -488,7 +490,7 @@ const FAQs = [
                 <div class="flex flex-col gap-2 md:py-1 lg:py-0">
                   <h3 class="text-16 md:text-19 lg:text-21 font-semibold text-electric">Mobile-friendly website</h3>
                   <p class="text-parchment text-16 lg:text-19">
-                    We ensure your website is readable, usable and good-looking on small screen sizes.
+                    I ensure your website is readable, usable and good-looking on small screen sizes.
                   </p>
                 </div>
               </div>
@@ -497,44 +499,58 @@ const FAQs = [
                 <div class="flex flex-col gap-2 md:py-1 lg:py-0">
                   <h3 class="text-16 md:text-19 lg:text-21 font-semibold text-electric">Fast-loading website</h3>
                   <p class="text-parchment text-16 lg:text-19">
-                    We build your website with custom code that makes your website load super fast.
+                    I build your website with custom code that makes your website load super fast.
                   </p>
                 </div>
               </div>
               <div class="flex flex-row gap-9">
                 <svg class='shrink-0 md:w-32 md:h-32' xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFF7EB"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
                 <div class="flex flex-col gap-2 md:py-1 lg:py-0">
-                  <h3 class="text-16 md:text-19 lg:text-21 font-semibold text-electric">Analytics Setup</h3>
+                  <h3 class="text-16 md:text-19 lg:text-21 font-semibold text-electric">Analytics setup</h3>
                   <p class="text-parchment text-16 lg:text-19">
-                    We add analytics to your website so you know how many visitors the website gets and which pages perform the best.
+                    I add analytics to your website so you know how many visitors the website gets and which pages perform the best.
+                  </p>
+                </div>
+              </div>
+              <div class="flex flex-row gap-9">
+                <svg class='shrink-0 md:w-32 md:h-32' xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFF7EB"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                <div id="one-time-hosting" class="hidden flex flex-col gap-2 md:py-1 lg:py-0">
+                  <h3 class="text-16 md:text-19 lg:text-21 font-semibold text-electric">One month of hosting</h3>
+                  <p class="text-parchment text-16 lg:text-19">
+                    For the one-time payment option, I cover the website hosting costs for 1 month after the website is launched.
+                  </p>
+                </div>
+                <div id="monthly-hosting" class="flex flex-col gap-2 md:py-1 lg:py-0">
+                  <h3 class="text-16 md:text-19 lg:text-21 font-semibold text-electric">Hosting is included</h3>
+                  <p class="text-parchment text-16 lg:text-19">
+                    The website hosting costs are included during the 12 months of the monthly payment plan.
                   </p>
                 </div>
               </div>
             </div>
           </div>
         </div>
-        <Button fixedWidth={{ isFixed: true, maxWidthClass: 'max-w-287' }} link="#schedule-call-section" data-umami-event="middle-section-btn-3">Get started</Button>
+        <Button fixedWidth={{ isFixed: true, maxWidthClass: 'max-w-259' }} link="/get-estimate/" data-umami-event="middle-section-btn-3">Get a free estimate</Button>
       </div>
       <div class="self-stretch toggle-group flex flex-col gap-20 md:gap-36">
-        <ServiceDetailsToggle title="Pricing Details">
+        <ServiceDetailsToggle title="Pricing details">
           <p>
-            Price may vary if the project is extra complicated, needs a special feature, or requires more pages than normal.
+            Price may vary if the project is extra complicated, needs a special feature, or requires more than six pages.
           </p>
           <p>
-            After determining your project needs, we set the price. Then you’ll approve it before the project starts. There will be no hidden costs.
+            After determining your project needs, I give you a quote. Then you’ll approve it before the project starts. There will be no hidden costs.
           </p>
         </ServiceDetailsToggle>
-        <ServiceDetailsToggle title="Hosting and Software Costs">
+        <ServiceDetailsToggle title="Hosting and software costs">
           <p>
-            Our website design service <span class="font-semibold">covers all website costs for 1 month</span>: primarly hosting and other software (like analytics).
+            My website design service includes the website hosting costs. If you choose the monthly payment option, I cover the hosting costs for the entire 12 months. 
+            If you choose the one-time payment option, hosting is included for 1 month after the website launch.
           </p>
-          <div>
-            <p class='mb-14'>
-              After that, the costs are simple: <span class="underline">$25/month</span>: hosting + software
-            </p>
-          </div>
           <p>
-            (All of this is included in <a href="/website-support-plans/" class="underline hover:no-underline focus:no-underline focus-visible:no-underline" data-umami-event="support-link-1">our website support service</a> as well.)
+            After that, the costs are simple: $25/month for hosting + software
+          </p>
+          <p>
+            (The hosting costs are included in <a href="/website-support-plans/" class="underline hover:no-underline focus:no-underline focus-visible:no-underline" data-umami-event="support-link-1">my website support service</a> as well.)
           </p>
         </ServiceDetailsToggle>
       </div>      
@@ -542,26 +558,26 @@ const FAQs = [
     <div class="flex flex-col gap-36 py-53 md:py-95 md:px-59 border-y-2 border-electric max-w-559 md:max-w-705">
       <H2 class="text-center" color='electric'>Free website support</H2>
       <Text class='text-parchment'>
-        We provide you with <span class="font-semibold">unlimited (100%) support for 1 month</span> after the launch of your website. This means:
+        I provide you with <span class="font-semibold">unlimited support for 1 month</span> after the launch of your website. This means:
       </Text>
       <div class="flex flex-col gap-36">
         <div class="flex flex-col gap-3 ps-36 border-s-5 border-parchment rounded-md">
           <Text class="text-electric font-semibold">Answers for questions</Text>
-          <Text class="text-parchment">Have a question about your website? Just ask us.</Text>
+          <Text class="text-parchment">Have a question about your website? Just ask me.</Text>
         </div>
         <div class="flex flex-col gap-3 ps-36 border-s-5 border-parchment rounded-md">
-          <Text class="text-electric font-semibold">Fixes of website bugs</Text>
-          <Text class="text-parchment">If there is something wrong with your website, we will fix it.</Text>
+          <Text class="text-electric font-semibold">Fixing website issues</Text>
+          <Text class="text-parchment">If there is something wrong with your website, I will fix it.</Text>
         </div>
         <div class="flex flex-col gap-3 ps-36 border-s-5 border-parchment rounded-md">
-          <Text class="text-electric font-semibold">Content Updates</Text>
-          <Text class="text-parchment">When you need your website updated, just ask us. (This is only for regular content updates, not major redesigns)</Text>
+          <Text class="text-electric font-semibold">Content updates</Text>
+          <Text class="text-parchment">When you need your website updated, just ask me. (This is only for regular content updates, not major redesigns)</Text>
         </div>
       </div>
       <Text class='text-parchment text-center mt-23 text-pretty'>
         <i>Want to continue having website support after the first month?</i> <br />
         <a href="/website-support-plans/" class="leading-[175%] text-electric hover:underline focus:underline focus-visible:underline" data-umami-event="support-link-2">
-          Check out our website support service.
+          Check out my website support service.
         </a>
       </Text>
     </div>
@@ -572,39 +588,39 @@ const FAQs = [
       <div class="md:basis-488 shrink-0 grow-1 flex flex-col items-center md:items-start gap-22">
         <H2><span class="text-spark">Zero-risk</span> guarantee</H2>
         <div class="flex flex-col gap-20">
-          <Text>If you wish to cancel before the project starts, we will give you a 100% refund. Just make sure you tell us at least 2 weeks before the scheduled start date.</Text>
+          <Text>If you wish to cancel before the project starts, I will give you a 100% refund. Just make sure you tell me at least 2 weeks before the scheduled start date.</Text>
           <Text>
-            We aim to give you the best value. 
+            I aim to give you the best value. 
             But if the initial website mockup is unsatisfactory, 
             you can cancel the project before the development begins and get your money back.
           </Text>
         </div>
-        <Button fixedWidth={{ isFixed: true, maxWidthClass: 'max-w-320', breakpoint: 'md' }} link="#schedule-call-section" data-umami-event="middle-section-btn-4">Schedule a call</Button>
+        <Button fixedWidth={{ isFixed: true, maxWidthClass: 'max-w-320', breakpoint: 'md' }} link="/get-estimate/" data-umami-event="middle-section-btn-4">Get a free estimate</Button>
       </div>
     </div>
   </section>
   <section class="relative flex flex-col items-center px-32 md:px-53 lg:px-95 pt-53 pb-106 md:pt-59 md:pb-118 lg:pt-95 lg:pb-190 bg-charcoal overflow-hidden">
     <div class="grow-1 flex flex-col gap-36 max-w-559 md:max-w-1210 w-full">
       <div class="flex flex-col gap-22">
-        <H2 color="electric">We want to help you</H2>
+        <H2 color="electric">I want to help you</H2>
         <Text class="text-parchment max-w-400 md:max-w-500">
-          If you have any questions, don't hesitate to contact us. 
-          We are happy to answer any questions you have. 
+          If you have any questions, don't hesitate to contact me. 
+          I am happy to answer any questions you have. 
         </Text>
         <Text class="text-parchment">
-          <span>Call or text us: </span> <br class="md:hidden">
+          <span>Call or text me: </span> <br class="md:hidden">
           <a href="tel:928-235-2121" class="font-semibold text-electric hover:underline active:underline focus:underline focus-visible:underline" data-umami-event="phone-link">
             928-235-2131
           </a>
         </Text>
         <Text class="text-parchment">
-          <span>Email us: </span><br class="md:hidden">
+          <span>Email me: </span><br class="md:hidden">
           <a href="mailto:hello@webchargedsolutions.com" class="font-semibold text-electric hover:underline active:underline focus:underline focus-visible:underline" data-umami-event="email-link">
             hello@webchargedsolutions.com
           </a>
         </Text>
       </div>
-      <Button link="/contact-us/" fixedWidth={{ isFixed: true, maxWidthClass: 'max-w-296', breakpoint: 'md' }} data-umami-event="middle-section-btn-5">Contact us now</Button>
+      <Button link="/contact-webcharged/" fixedWidth={{ isFixed: true, maxWidthClass: 'max-w-296', breakpoint: 'md' }} data-umami-event="middle-section-btn-5">Contact me now</Button>
     </div>
     <picture class="lightning-graphic absolute right-0 md:w-425 lg:w-615">
       <!-- Mobile: loads on screens 750px and under -->
@@ -639,75 +655,32 @@ const FAQs = [
       </div>
     </div>
   </section>
-  <section id='schedule-call-section' class="flex flex-col items-center px-32 md:px-53 lg:px-95 py-59">
+  <section class="flex flex-col items-center px-32 md:px-53 lg:px-95 py-59">
     <div class="grow-1 flex flex-col gap-36 max-w-559 md:max-w-1210">
       <div class="flex flex-col md:flex-row-reverse items-center md:items-start gap-36">
         <img class="rounded-md headshot-2-owner" src="/images/headshot-2-owner-jakin-stahl.webp" alt="Headshot of the owner Jakin Stahl" width="160" height="200" loading="lazy">
         <div class="flex flex-col gap-22 md:gap-36">
-          <H2>Schedule a call</H2>
+          <H2>Request your free estimate</H2>
           <div class="flex flex-col gap-14">
             <Text>
-              Ready to start your project? 
-              Begin by having a 30-minute call with me (Jakin). 
-              I want to understand your needs and figure out if it makes sense to work together.
-            </Text>
-            <Text>
-              No pressure. Zero commitment. Just a conversation.
+              I am happy to provide you with a free estimate for your website project. 
+              After I review your project needs, I will send over a rough estimate. 
+              Then you can decide if you want to move forward with the project.
             </Text>
           </div>
-        </div>
-      </div>
-      <div>
-        <div class="cal-facade-wrapper">
-          <!-- Placeholder shown before the embed loads -->
-          <div id="cal-facade" aria-label="Booking calendar loading area">
-            <div class="cal-placeholder">
-              <Text class="font-semibold text-center">Loading booking calendar…</Text>
-            </div>
-          </div>
-
-          <!-- For when the calendar can't be loaded (cookie reasons) -->
-          <div id="cal-load-error" class="hidden flex flex-col gap-32 md:gap-36 items-center px-12 md:px-22 py-20 md:py-36 border-[1.5px] border-charcoal rounded-md">
-            <H3>⚠️ The booking calendar failed to load.</H3>
-            <p>Your cookie settings do not allow us to display the booking calendar.</p>
-            <div class="flex flex-col items-center gap-12 md:gap-14">
-              <Text>
-                <a href="#" onclick="if(typeof zaraz !== 'undefined'){zaraz?.showConsentModal();} return false" class="underline hover:text-spark active:text-spark focus:text-spark focus-visible:text-spark">Adjust your cookie settings</a> and <a href="" class="underline hover:text-spark active:text-spark focus:text-spark focus-visible:text-spark">refresh the page</a>.
-              </Text>
-              <Text>OR</Text>
-              <Button link="https://cal.com/jakinstahl/project-planning-call/" target='_blank' class="self-center" data-umami-event="external-booking-btn">Open booking page</Button>
-            </div>
-          </div>
-          <!-- For when the calendar can't be loaded (browser or blocker reasons) -->
-          <div id="cal-load-error-2" class="hidden flex flex-col gap-19 md:gap-21 items-center px-12 md:px-22 py-20 md:py-36 border-[1.5px] border-charcoal rounded-md">
-            <H3>⚠️ The booking calendar failed to load.</H3>
-            <p class="mb-15">This could be because of your browser settings or a browser extension (like an ad blocker).</p>
-            <Button link="https://cal.com/jakinstahl/project-planning-call/" target='_blank' class="self-center" data-umami-event="external-booking-btn">Open booking page</Button>
-          </div>
-
-          <!-- The actual cal.com container (hidden initially) -->
-          <div 
-            id="my-cal-inline-project-planning-call" 
-            style="width:100%; overflow:scroll; display:none;"
-          >
-          </div>
+          <Button class="self-start" link="/get-estimate/" data-umami-event="page-bottom-cta-btn">Get an estimate today</Button>
         </div>
       </div>
     </div>
   </section>
   <script>
     import '../scripts/toggle-script.js';
-    import '../scripts/load-cal.js';
-    import '../scripts/close-menu.js';
     import '../scripts/toggle-webdesign-price.js';
   </script>
 </MainLayout>
 
 <style>
   @media screen and (width < 46.875rem) {
-    .game-plan-line {
-      height: 90%;
-    }
     .lightning-graphic {
       bottom: calc((42.125rem - 100%) / -2);
       right: calc(-1 * (188px + (55.512px - 15.42vw)));
@@ -715,12 +688,6 @@ const FAQs = [
     .gray-lightning {
       top: calc((31.625rem - 100%) / -2);
     }
-  }
-  @media screen and (min-width: 46.875rem) {
-    .game-plan-line {
-      height: calc(90% - 4.5rem);
-    }
-    
   }
   @media screen and (min-width: 46.875rem) and (width < 71.875rem) {
     .lightning-graphic {

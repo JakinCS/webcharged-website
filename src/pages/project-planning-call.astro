@@ -14,9 +14,9 @@ const schemaMarkup = {
       "@type": "WebPage",
       "@id": "https://webchargedsolutions.com/project-planning-call/#webpage",
       "url": "https://webchargedsolutions.com/project-planning-call",
-      "name": "Want to Discuss Your Project? - Schedule a Call with Us",
+      "name": "Want to Discuss Your Project? - Schedule a Call with Me",
       "isPartOf": { "@id": "https://webchargedsolutions.com/#website" },
-      "description": "Schedule a 30 minute call with us to discuss your project. We want to understand your goals. No obligation to work with us.",
+      "description": "Schedule a 30 minute call with me to discuss your project. I want to understand your goals. No obligation to work with me.",
       "breadcrumb": { "@id": "https://webchargedsolutions.com/project-planning-call/#breadcrumb" },
       "mainEntity": {
         "@type": "ScheduleAction",
@@ -69,22 +69,22 @@ const schemaMarkup = {
 }
 
 const headContent = {
-  metaTitle: "Want to Discuss Your Project? - Schedule a Call with Us",
-  metaDescription: "Schedule a 30 minute call with us to discuss your project. We want to understand your goals. No obligation to work with us.",
+  metaTitle: "Want to Discuss Your Project? - Schedule a Call with Me",
+  metaDescription: "Schedule a 30 minute call with me to discuss your project. I want to understand your goals. No obligation to work with me.",
   schemaMarkup,
-  socialMediaImagePath: '/images/social/Project-Planning-Call-Facebook.jpg',
-  socialMediaImageDesc: 'WebCharged. Book a 30 minute call with us to discuss your project',
-  twitterImagePath: '/images/social/Project-Planning-Call-Twitter.jpg',
+  socialMediaImagePath: '/images/social/Project-Discussion-Call-Facebook.jpg',
+  socialMediaImageDesc: 'WebCharged. Book a 30 minute call with me to discuss your project',
+  twitterImagePath: '/images/social/Project-Discussion-Call-Twitter.jpg',
 }
 ---
 
 <MainLayout headContent={headContent}>
-  <section class="flex justify-center bg-blue-gradient px-32 md:px-53 lg:px-59 py-85 md:py-223 lg:py-249">
+  <section class="flex justify-center bg-blue-gradient px-32 md:px-53 lg:px-59 py-85 md:py-138 lg:py-154">
     <div class="grow-1 flex flex-col gap-20 md:gap-22 lg:gap-36 max-w-1281">
-      <H1>Book your project planning call!</H1>
+      <H1>Discuss your website design project</H1>
       <div class="flex flex-col gap-9">
-        <Text class="text-parchment max-w-300 md:max-w-350 lg:max-w-400">
-          Ready to get a professional website and start increasing your profits?
+        <Text class="text-parchment max-w-300 md:max-w-350 lg:max-w-640">
+          Book a time with me to discuss your project. I want to understand your goals and answer any questions you may have.
         </Text>
         <Text class="text-parchment font-semibold">
           Let’s talk.
@@ -93,21 +93,17 @@ const headContent = {
     </div>
   </section>
   <section class="flex justify-center px-32 md:px-53 lg:px-59 py-53 md:py-95">
-    <div class="grow-1 flex flex-col gap-20 md:gap-36 max-w-1281">
-      <H2 class="md:text-center">What's a project planning call?</H2>
+    <div class="grow-1 flex flex-col gap-36 md:gap-59 max-w-1281">
+      <H2 class="md:text-center">Book a call using the calendar</H2>
       <div class="flex flex-col gap-20">
+        <H3>What's the call about?</H3>
         <Text>
-          <span class="font-semibold">It’s a quick 30 min call.</span> We’ll discuss your project and understand your goals. It’s a opportunity to answer any questions you may have.
+          <span class="font-semibold">It’s a quick 15 min call.</span> We’ll discuss your project so I can understand what you are looking for. I should get everything I need to give you a close estimate of the cost of the project.
         </Text>
         <Text>
-          <span class="font-semibold">There’s no pressure or obligation.</span> It’s simply a conversation to figure out if we’d make a good team.
+          <span class="font-semibold">It’s simply a conversation.</span> It's a great opportunity for you to ask any questions you may have. Regardless of whether you chose to work with me or not, you should come away with a clearer idea of your needs.
         </Text>
       </div>
-    </div>
-  </section>
-  <section class="flex justify-center px-32 md:px-53 lg:px-59 pb-53 md:pb-95 pt-12 md:pt-14">
-    <div class="grow-1 flex flex-col gap-20 md:gap-36 max-w-1281">
-      <H2 class="md:text-center">Book a call using the calendar</H2>
       <Text>
         Choose a day and a time that works best for you on the booking calendar below. After you book a call, you’ll receive an email with details confirming the call.
       </Text>
@@ -123,7 +119,7 @@ const headContent = {
           <!-- For when the calendar can't be loaded (cookie reasons) -->
           <div id="cal-load-error" class="hidden flex flex-col gap-32 md:gap-36 items-center px-12 md:px-22 py-20 md:py-36 border-[1.5px] border-charcoal rounded-md">
             <H3>⚠️ The booking calendar failed to load.</H3>
-            <p>Your cookie settings do not allow us to display the booking calendar.</p>
+            <p>Your cookie settings do not allow me to display the booking calendar.</p>
             <div class="flex flex-col items-center gap-12 md:gap-14">
               <Text>
                 <a href="#" onclick="if(typeof zaraz !== 'undefined'){zaraz?.showConsentModal();} return false" class="underline hover:text-spark active:text-spark focus:text-spark focus-visible:text-spark">Adjust your cookie settings</a> and <a href="" class="underline hover:text-spark active:text-spark focus:text-spark focus-visible:text-spark">refresh the page</a>.
@@ -140,33 +136,38 @@ const headContent = {
           </div>
 
           <!-- The actual cal.com container (hidden initially) -->
-          <div 
+          <!-- <div 
             id="my-cal-inline-project-planning-call" 
             style="width:100%; overflow:scroll; display:none;"
           >
+          </div> -->
+          <div 
+            id="my-cal-inline-project-discussion-call" 
+            style="width:100%; overflow:scroll; display:none;"
+          >  
           </div>
         </div>
       </div>
     </div>
   </section>
-  <section class="flex flex-col items-center px-32 md:px-53 lg:px-59 py-85 md:py-138 lg:py-154 bg-blue gap-32 md:gap-36">
+  <section class="flex flex-col items-center px-32 md:px-53 lg:px-59 py-85 md:py-95 bg-blue gap-32 md:gap-36">
     <div class="flex flex-col items-center gap-12 md:gap-14">
-      <H2 color="parchment">Call or text us to book</H2>
+      <H2 color="parchment">Call or text me to book</H2>
       <Text class="text-parchment max-w-450 md:max-w-535 lg:max-w-600">
         If you prefer calling or texting instead of using the calendar, you can call or text at:
       </Text>
     </div>
     <a class="text-33 md:text-47 text-electric underline hover:text-spark active:text-park focus:text-spark focus-visible:text-spark" href="tel:928-235-2131" data-umami-event="phone-link">928-235-2131</a>
-    <Text class='text-parchment'>We look forward to hearing from you!</Text>
+    <Text class='text-parchment'>I look forward to hearing from you!</Text>
   </section>
   <CTASection>
     <div class="flex flex-col gap-20 lg:gap-22">
-      <H2>Got questions for us?</H2>
+      <H2>Got questions for me?</H2>
       <Text>
-        We’d love to hear from you, so feel free to reach out, and we’ll get back to you!
+        We’d love to hear from you, so feel free to reach out, and I’ll get back to you!
       </Text>
     </div>
-    <Button class="self-start" link="/contact-us/" data-umami-event="page-bottom-cta-btn">Reach out to us</Button>
+    <Button class="self-start" link="/contact-webcharged/" data-umami-event="page-bottom-cta-btn">Reach out to me</Button>
   </CTASection>
   <script>
     import '../scripts/load-cal.js';

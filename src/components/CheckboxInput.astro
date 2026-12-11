@@ -10,7 +10,7 @@ const {
 
 const baseStyles = 'sr-only'
 const inputStyles = baseStyles + (className ? ' ' + className : '')
-const labelStyles = "checkbox-label flex gap-12 text-parchment cursor-pointer select-none"
+const labelStyles = "checkbox-label flex gap-12 py-8 -my-8 text-parchment cursor-pointer select-none"
 
 ---
 
@@ -24,7 +24,7 @@ const labelStyles = "checkbox-label flex gap-12 text-parchment cursor-pointer se
     </span>
   </label>
 
-  <p class="hidden group-has-[input:user-invalid]:block text-error font-semibold text-16 mt-4">Required</p>
+  <p class="hidden group-has-[input:user-invalid]:block [.show-errors_&]:group-has-[input:invalid]:block text-error font-semibold text-16 mt-4">Required</p>
   
 </div>
 
@@ -52,7 +52,7 @@ const labelStyles = "checkbox-label flex gap-12 text-parchment cursor-pointer se
       border-color .2s;
     position: relative;
   }
-  input:user-invalid + .checkbox-indicator {
+  input:user-invalid + .checkbox-indicator, :global(.show-errors) input:invalid + .checkbox-indicator {
     border-color: var(--color-error);
   }
   .checkbox-indicator::after {
@@ -70,7 +70,7 @@ const labelStyles = "checkbox-label flex gap-12 text-parchment cursor-pointer se
   .checkbox-label:hover .checkbox-indicator {
     border-color: #b5ada0;
   }
-  .checkbox-label:hover:has(input:user-invalid) .checkbox-indicator {
+  .checkbox-label:hover:has(input:user-invalid) .checkbox-indicator, :global(.show-errors) .checkbox-label:hover:has(input:invalid) .checkbox-indicator {
     border-color: var(--color-error);
     opacity: .8;
   }

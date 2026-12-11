@@ -1,7 +1,12 @@
 ---
 const { link,  class: className, ...rest } = Astro.props;
+
+const regClasses = "footer-menu-link font-semibold text-parchment py-4 -my-2 underline-offset-3 ";
+const stateClasses = "[&[aria-current='page']]:underline hover:text-spark focus:text-spark focus-visible:text-spark active:text-parchment-shade-2 active:underline";
+
+const classes = regClasses + stateClasses + (className ? " " + className : "");
 ---
 
-<a href={link} class={"footer-menu-link lg:text-21 font-semibold text-electric hover:text-spark focus:text-spark focus-visible:text-spark active:text-spark [&[aria-current='page']]:text-spark" + (className ? " " + className : "")} {...rest}>
+<a href={link} class={classes} {...rest}>
   <slot />
 </a>
