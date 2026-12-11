@@ -29,7 +29,7 @@ form.addEventListener('submit', async (e) => {
     const result = await res.json();
 
     if (result.success) {
-      status.textContent = '✓ Message sent! We\'ll get back to you soon.';
+      status.textContent = '✓ Message sent! I\'ll get back to you soon.';
       form.reset();
       hidePhoneField();
       umami.track('get-support-form-submitted');

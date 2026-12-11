@@ -16,17 +16,17 @@ const schemaMarkup = {
   "@graph": [
     {
       "@type": "ContactPage",
-      "@id": "https://webchargedsolutions.com/contact-us/#webpage",
-      "url": "https://webchargedsolutions.com/contact-us",
+      "@id": "https://webchargedsolutions.com/contact-webcharged/#webpage",
+      "url": "https://webchargedsolutions.com/contact-webcharged",
       "name": "Contact WebCharged - 24 Hour Average Response Time",
       "isPartOf": { "@id": "https://webchargedsolutions.com/#website" },
-      "description": "Ask questions or share details about your project. We respond quickly and look forward to connecting and helping you achieve your goal.",
-      "breadcrumb": { "@id": "https://webchargedsolutions.com/contact-us/#breadcrumb" },
+      "description": "Ask questions or share details about your project. I respond quickly and look forward to connecting and helping you achieve your goal.",
+      "breadcrumb": { "@id": "https://webchargedsolutions.com/contact-webcharged/#breadcrumb" },
       "mainEntity": { "@id": "https://webchargedsolutions.com/#organization" }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://webchargedsolutions.com/contact-us/#breadcrumb",
+      "@id": "https://webchargedsolutions.com/contact-webcharged/#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -37,7 +37,7 @@ const schemaMarkup = {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Contact Us"
+          "name": "Contact WebCharged"
         }
       ]
     },
@@ -64,8 +64,8 @@ const schemaMarkup = {
       },
       "potentialAction": {
         "@type": "CommunicateAction",
-        "target": "https://webchargedsolutions.com/contact-us",
-        "description": "We typically respond to contact form inquiries within 1 business day."
+        "target": "https://webchargedsolutions.com/contact-webcharged",
+        "description": "I typically respond to contact form inquiries within 1 business day."
       }
     }
   ]
@@ -73,7 +73,7 @@ const schemaMarkup = {
 
 const headContent = {
   metaTitle: "Contact WebCharged - 24 Hour Average Response Time",
-  metaDescription: "Ask questions or share details about your project. We respond quickly and look forward to connecting and helping you achieve your goal.",
+  metaDescription: "Ask questions or share details about your project. I respond quickly and look forward to connecting and helping you achieve your goal.",
   schemaMarkup,
 }
 
@@ -96,8 +96,8 @@ const radioInput2Options = [
   <section class="flex justify-center bg-blue-gradient px-32 md:px-53 lg:px-59 py-85 md:py-154 lg:py-249">
     <div class="grow-1 flex flex-col gap-20 max-w-1281">
       <H1>Let's connect!</H1>
-      <Text class="text-parchment max-w-350 md:max-w-425 lg:max-w-475">
-        Don’t hesitate to contact us. We are happy to talk with you and answer any questions you have.
+      <Text class="text-parchment max-w-325 md:max-w-390 lg:max-w-425">
+        Don’t hesitate to contact me, Jakin, the owner. I am happy to talk with you and answer any questions you have.
       </Text>
     </div>
   </section>
@@ -106,8 +106,7 @@ const radioInput2Options = [
       <H2 class="text-center">Direct communication</H2>
       <div class="flex flex-col gap-14">
         <Text>
-          Feel free to contact us directly. You can call us, text us, and send us an email. 
-          You’ll be talking directly to me (Jakin), the owner.
+          Feel free to contact me (Jakin), the owner, directly. You can call me, text me or send me an email. 
         </Text>
         <Text>
           <span class="font-semibold">Call/Text:</span> <a data-umami-event="phone-link" href="tel:928-235-2131" class="underline hover:text-spark focus:text-spark focus-visible:text-spark active:text-spark">928-235-2131</a>
@@ -123,10 +122,10 @@ const radioInput2Options = [
       <H2 class="text-center" color='electric'>Use the contact form</H2>
       <div class="flex flex-col gap-20">
         <Text class="text-parchment">
-          You may use this contact form instead of contacting us directly. When you submit the form, we will receive an email.
+          You may use this contact form instead, if you prefer. When you submit the form, I will receive an email.
         </Text>
         <Text class="text-parchment">
-          We typically respond within 1 business day.
+          I typically respond within 1 business day.
         </Text>
       </div>
     </div>
@@ -136,7 +135,7 @@ const radioInput2Options = [
         <TextInput type="email" label="Email Address" name="email" placeholder="JohnDoe@mycompany.com" isRequired={true}/>
         <RadioInput class="peer" label="Preferred Contact Method" name="contact_method" options={radioInput1Options} isRequired={true}/>
         <TextInput class="hidden peer-has-[input[value='phone']:checked]:block" type="tel" label="Phone Number" name="phone" placeholder="123-456-7890" disabled/>
-        <RadioInput label="What are you contacting us about?" name="contact_reason" options={radioInput2Options} isRequired={true}/>
+        <RadioInput label="What are you contacting me about?" name="contact_reason" options={radioInput2Options} isRequired={true}/>
         <HoneypotInput label="Company Name" name="company_name" />
         <TextArea label="Message" name="message" placeholder="I'd like to talk about..." isRequired={true}/>
         <div class="flex flex-col gap-20">
@@ -146,7 +145,7 @@ const radioInput2Options = [
             WebCharged Web Solutions LLC, including customer care and project/service delivery notifications. 
             Message frequency varies. Message and data rates may apply. 
             Reply STOP to opt out, HELP for help. 
-            View our <a href="/privacy-policy/" target="_blank" class="underline hover:text-electric focus:text-electric focus-visible:text-electric">Privacy Policy</a> and <a href="/terms-and-conditions/" target="_blank" class="underline hover:text-electric focus:text-electric focus-visible:text-electric">Terms & Conditions</a>.
+            View the <a href="/privacy-policy/" target="_blank" class="underline hover:text-electric focus:text-electric focus-visible:text-electric">Privacy Policy</a> and <a href="/terms-and-conditions/" target="_blank" class="underline hover:text-electric focus:text-electric focus-visible:text-electric">Terms & Conditions</a>.
           </CheckboxInput>
         </div>
         <Button type="submit" class="self-center md:mt-23" data-umami-event="contact-form-btn">Start a conversation</Button>

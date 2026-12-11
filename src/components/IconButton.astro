@@ -1,0 +1,70 @@
+---
+// @ts-nocheck
+
+const {
+  color = "spark",
+  size = "md",
+  ariaLabel,
+  class: className,
+  ...rest
+} = Astro.props;
+
+const bgMap = {
+  spark: "bg-spark",
+  parchment: "bg-parchment",
+  none: "bg-transparent border-[1.5px] border-parchment",
+};
+
+const sizeMap = {
+  sm: "w-40 h-40",
+  md: "w-48 h-48",
+  lg: "w-56 h-56",
+};
+
+const colorStyles = bgMap[color] ?? bgMap.spark;
+const sizeStyles = sizeMap[size] ?? sizeMap.md;
+const buttonStyles =
+  "inline-flex shrink-0 items-center justify-center rounded-md " +
+  "cursor-pointer disabled:cursor-not-allowed disabled:opacity-75 " +
+  colorStyles + " " +
+  sizeStyles +
+  (className ? " " + className : "");
+---
+
+<button class={buttonStyles} aria-label={ariaLabel} {...rest}>
+  <span class="inline-flex shrink-0 items-center justify-center [&>svg]:block [&>svg]:max-w-full [&>svg]:max-h-full">
+    <slot name="icon" />
+    <slot />
+  </span>
+</button>
+
+<style>
+  button {
+    transition: background 0.2s ease-in-out;
+
+    &.bg-spark:hover,
+    &.bg-spark:focus-visible,
+    &.bg-spark:active {
+      background: var(--color-spark-400);
+    }
+
+    &.bg-parchment:hover,
+    &.bg-parchment:focus-visible,
+    &.bg-parchment:active {
+      background: var(--color-parchment-400);
+    }
+
+    &.bg-transparent:hover,
+    &.bg-transparent:focus-visible,
+    &.bg-transparent:active {
+      background: #00000044;
+    }
+    &.bg-transparent:focus-visible {
+      outline: 1.5px solid var(--color-parchment);
+      outline-offset: 3px;
+    }
+    &.bg-transparent:disabled {
+      background: transparent;
+    }
+  }
+</style>
