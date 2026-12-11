@@ -29,8 +29,8 @@ form.addEventListener('submit', async (e) => {
     if (!error && result?.success) {
       status.textContent = '✓ Message sent! I\'ll get back to you soon.';
       form.reset();
-      hidePhoneField();
-      umami.track('estimate-form-submitted');
+      handleBackButtonClick();
+      window.umami?.track('estimate-form-submitted');
     } else {
       status.textContent = error?.message || 'Something went wrong. Please try again.';
       if (!status.hasAttribute("data-error")) status.setAttribute("data-error", "")
