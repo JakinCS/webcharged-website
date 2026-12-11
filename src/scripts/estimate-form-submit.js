@@ -28,7 +28,9 @@ form.addEventListener('submit', async (e) => {
 
     if (!error && result?.success) {
       window.umami?.track('estimate-form-submitted');
-      window.location.assign('/estimate-request-thank-you/');
+      window.setTimeout(() => {
+        window.location.assign('/estimate-request-thank-you/');
+      }, 1000);
     } else {
       status.textContent = error?.message || 'Something went wrong. Please try again.';
       if (!status.hasAttribute("data-error")) status.setAttribute("data-error", "")
