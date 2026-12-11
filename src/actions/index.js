@@ -45,13 +45,9 @@ export const server = {
 
       if (typeof apiKey !== "string" || !apiKey || typeof toEmail !== "string" || !toEmail) {
         console.error("Estimate form email service is not configured.");
-        // throw new ActionError({
-        //   code: "INTERNAL_SERVER_ERROR",
-        //   message: "Failed to send. Please try again.",
-        // });
         throw new ActionError({
           code: "INTERNAL_SERVER_ERROR",
-          message: `DEBUG: Missing env vars (hasApiKey=${Boolean(apiKey)}, hasToEmail=${Boolean(toEmail)})`,
+          message: "Failed to send. Please try again.",
         });
       }
 
@@ -88,26 +84,17 @@ export const server = {
         });
       } catch (error) {
         console.error("Brevo email request failed:", error);
-        // throw new ActionError({
-        //   code: "INTERNAL_SERVER_ERROR",
-        //   message: "Failed to send. Please try again.",
-        // });
         throw new ActionError({
           code: "INTERNAL_SERVER_ERROR",
-          message: `DEBUG: Fetch threw: ${error instanceof Error ? error.message : String(error)}`,
+          message: "Failed to send. Please try again.",
         });
       }
 
       if (!response.ok) {
         console.error("Brevo email request failed with status:", response.status, await response.text());
-        // throw new ActionError({
-        //   code: "INTERNAL_SERVER_ERROR",
-        //   message: "Failed to send. Please try again.",
-        // });
-        const errText = await response.text();
         throw new ActionError({
           code: "INTERNAL_SERVER_ERROR",
-          message: `DEBUG: Brevo ${response.status}: ${errText}`,
+          message: "Failed to send. Please try again.",
         });
       }
 
